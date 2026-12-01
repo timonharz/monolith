@@ -1,0 +1,17 @@
+.venv/
+.tools/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+runs/
+staging/
+output/
+.env
+.env.*
+*.pem
+*.p12
+*.p8
+*.key
+.mplconfig/
+.DS_Store
