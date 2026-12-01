@@ -1,38 +1,42 @@
 # Monolith
 
-Monolith is a research codebase for generating compute architectures from
-graphs and RTL, then checking their behavior and mapped hardware cost. The
-current research question is whether a learned architecture policy can produce
-better **real hardware designs** than conventional search under the same
-evaluation budget.
+**Graph-guided architecture search for real RTL.** Monolith extracts hardware
+graphs from processor and accelerator source code, proposes architectural
+changes, emits candidate RTL, and evaluates candidates with functional checks
+and standard-cell tools. The research goal is to learn a policy that finds
+better hardware than conventional search under the **same specifications,
+technology, proposal count, and evaluation budget**.
 
-> **Research status:** Architecture generation, typed edits, graph models, and
-> hardware evaluation flows are implemented. The verified real-design dataset
-> is still small, some sequential proofs remain unresolved, and the learned
-> policy has **not** demonstrated an advantage over uniform or evolutionary
-> architecture search. This repository does not claim silicon PPA or a
-> production-ready chip design tool.
+> **Research status (December 2026):** The generation and evaluation pipeline
+> works, but the verified architecture-outcome dataset is small. A learned
+> policy has **not** yet beaten uniform or evolutionary architecture search in
+> a matched hardware benchmark. Monolith is a research prototype, not a chip
+> implementation or silicon PPA claim.
 
-## What is here
+## How it works
 
-| Path | Contents |
-|---|---|
-| [monolith/](monolith/) | Graph schemas, architecture compiler, models, search, RTL and EDA interfaces |
-| [tests/](tests/) | Unit and integration tests; some require local RTL and EDA artifacts |
-| [docs/](docs/) | Design contracts, experimental methods, and historical stage reports |
+```mermaid
+flowchart LR
+    A["Pinned real RTL"] --> B["Hierarchical hardware graph"]
+    B --> C["Typed edit or search proposal"]
+    C --> D["Candidate RTL"]
+    D --> E["Simulation and formal checks"]
+    D --> F["Synthesis and timing"]
+    E --> G["Provenance-tracked outcome"]
+    F --> G
+```
 
-The hardware workflow pins source RTL and hashes, extracts a hierarchical
-graph, proposes a typed architectural edit, compiles RTL, checks behavior, maps
-to a technology library, measures timing, and records the outcome with its
-provenance. A candidate becomes a training label only when the required
-verification and measurement gates pass.
+Verified outcomes pair source identity and correctness evidence with the
+relevant measurement receipts. A timing label also requires valid constraints
+and clean electrical checks. Structural graphs without PPA are useful for
+representation learning; they are not performance labels.
 
 ## Quick start
 
-Use Python **3.11 or newer**. The basic code and source-only tests do not need
-an EDA installation.
+The public checkout needs Python **3.11+**. These commands exercise the code
+and source-only tests; they do not require RTL downloads or EDA tools.
 
-~~~sh
+```sh
 git clone https://github.com/timonharz/monolith.git
 cd monolith
 python3.11 -m venv .venv
@@ -40,59 +44,60 @@ source .venv/bin/activate
 python -m pip install -e '.[dev]'
 python -m monolith doctor --device cpu
 python -m pytest -q tests/test_graph.py tests/test_evaluator.py tests/test_data.py
-~~~
+```
 
-The source-only test selection above passed **42 tests** in the release
-workspace. The full test suite also exercises flows that need pinned external
-RTL, the local EDA toolchain, or experiment artifacts.
+The selected tests passed **42/42** in the release workspace. The complete
+suite includes tests that require pinned external RTL, EDA installations, or
+local experiment artifacts.
 
-On an Apple Silicon Mac, check the exact Python environment you intend to use:
+For neural work on Apple Silicon, check MPS in the environment you will use:
 
-~~~sh
+```sh
 python -m monolith doctor --device mps
-~~~
+```
 
-An explicit MPS request fails if MPS is unavailable; neural training does not
-silently switch to CPU. The current native arm64 Python 3.11 environment
-detects MPS, but the data-quality gate still prevents a new architecture
-ranking training campaign.
+An explicit MPS request fails when MPS is unavailable; it does not silently
+switch to CPU. MPS availability alone does not clear the data-quality gate for
+architecture-ranking training.
 
-## Current evidence
+## What is verified so far?
 
-- The v1 baseline is a Graph Transformer with a constrained typed-edit
-  decoder. It can generate and evaluate candidate RTL, but its previous policy
-  did not beat uniform valid architecture selection.
-- Real-source comparisons have separate provenance tiers for unchanged
-  upstream RTL, narrowly repaired source, and generated diagnostics. The
-  local verified-comparison dataset is too small for a credible held-out
-  learned-ranking or search-advantage claim.
-- Nangate45 Yosys/ABC and OpenSTA results are **pre-layout estimates**.
-  Valid timing requires clean setup, hold, and electrical checks under the
-  same constraints. Power, placement, routing, extracted parasitics, and
-  silicon performance are outside the current measurements.
-- New candidate results are kept out of training when source-to-map proof,
-  functional equivalence, or timing qualification is incomplete.
+| Area | Current evidence and limit |
+|---|---|
+| RTL representation | Hierarchical graphs can be extracted from pinned real source. Graph-only records have no PPA label. |
+| Candidate generation | Typed edits and search can produce compilable candidate RTL. Each proposed change still needs its own correctness and hardware checks. |
+| Functional verification | Some candidate comparisons are qualified; sequential multi-transaction proof coverage remains an active research task. Incomplete proofs are excluded from verified outcomes. |
+| Area and timing | Qualified results use Nangate45 Yosys/ABC synthesis and OpenSTA with electrical checks. These are **pre-layout estimates**, not routed or silicon measurements; power is not measured. |
+| Learned search | No demonstrated advantage over conventional architecture search under matched hardware budgets. |
 
-## Methods and background
+Earlier v0/v0.1 studies used an analytical evaluator and are separate from
+real-hardware outcomes. The historical v0.3 search campaign is frozen at
+**40/45** completed searches and is not a completed learned-search win.
 
-- [Architecture compiler contract](docs/architecture-compiler.md)
-- [v0.3 architecture generation workflow](docs/v0.3-workflow.md)
-- [Real-hardware source and EDA workflow](docs/real-1.md)
-- [Architecture Intelligence v1 preparation](docs/monolith-architecture-intelligence-v1-preparation.md)
-- [Graph schema](docs/graph-schema.md) and [evaluation assumptions](docs/evaluator.md)
+## Repository map
 
-Earlier v0 and v0.1 results use an analytical evaluator and are separate from
-the real-hardware outcome dataset. The v0.3 search campaign is frozen at
-40/45 completed searches by instruction; it must not be resumed or presented
-as a completed learned-search win.
+| Path | Contents |
+|---|---|
+| [monolith/](monolith/) | Graphs, architecture compiler, models, search, RTL, and EDA interfaces |
+| [tests/](tests/) | Source-only and tool-dependent regression tests |
+| [docs/](docs/) | Design contracts, methods, and historical research reports |
 
-## Reproduction boundary
+Start with the [architecture compiler contract](docs/architecture-compiler.md),
+[graph schema](docs/graph-schema.md), and
+[real-hardware workflow](docs/real-1.md). The
+[source catalog](docs/real-1-sources.md),
+[EDA setup](docs/real-1-eda.md), and
+[timing method](docs/real-1-timing.md) describe the external inputs and
+measurements. The [Architecture Intelligence v1 preparation
+note](docs/monolith-architecture-intelligence-v1-preparation.md) explains the
+research direction.
 
-This public repository includes the implementation, tests, and method
-documents. Large experiment workspaces under **runs/**, **staging/**, and
-**output/**, third-party RTL snapshots, local EDA installations, model
-checkpoints, and raw receipts are excluded from Git. Therefore, cloning this
-repository alone does **not** reproduce the reported real-hardware outcomes.
-The local research report records exact tool versions, source hashes,
-commands, failures, and receipt paths for the workspace where those
-experiments were run.
+## Reproducibility boundary
+
+This repository contains source code, tests, and method documents. Large
+experiment directories (`runs/`, `staging/`, and `output/`), third-party
+RTL snapshots, EDA binaries, technology files, model checkpoints, and raw
+receipts are not committed. **A clone can run the quick start, but cannot by
+itself reproduce the reported hardware measurements.** Those measurements
+require the pinned sources, matching tools and library, constraints, and
+recorded verification receipts described in the research workflow.
