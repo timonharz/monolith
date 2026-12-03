@@ -80,6 +80,27 @@ def extract_observed_architecture(design, elaboration=None, *, source_preparatio
     for record in design.get("source_files", []):
         if _sha(record["path"]) != record["sha256"]:
             raise ValueError("Authentic source bytes changed before architecture extraction")
+    return _extract_hierarchy(design, elaboration, source_preparation, source_design=True)
+
+
+def extract_search_candidate(design, elaboration):
+    """Read the hardware structure of an emitted design as an inference-only graph."""
+    spec = elaboration["specification"]
+    path = Path(elaboration["hierarchical_json"])
+    if (elaboration["status"] != "complete" or spec["kind"] != "elaboration"
+            or spec["top"] != design["top"] or _sha(path) != elaboration["output_sha256"]["hierarchy.json"]):
+        raise ValueError("Generated design and elaborated hierarchy disagree")
+    dependencies = spec["source"]["dependency_sha256"]
+    if not dependencies or any(_sha(name) != sha for name, sha in dependencies.items()):
+        raise ValueError("Generated design source dependencies changed")
+    sources = [{"path": str(name), "sha256": sha} for name, sha in sorted(dependencies.items())]
+    description = {**design, "hierarchical_json": str(path), "source_files": sources,
+                   "authentic_source": False, "augmentation": True, "ai_generated_by_monolith": True,
+                   "training_eligible": False, "training_admitted": False}
+    return _extract_hierarchy(description, elaboration, None, source_design=False)
+
+
+def _extract_hierarchy(design, elaboration, source_preparation, *, source_design):
     path = Path((elaboration or {}).get("hierarchical_json", design["hierarchical_json"]))
     raw = json.loads(path.read_text())
     modules = raw["modules"]
@@ -249,7 +270,8 @@ def extract_observed_architecture(design, elaboration=None, *, source_preparatio
                           source_manifest_path=str(manifest_path), source_manifest_sha256=_sha(manifest_path))
     result = {"schema_version": SCHEMA_VERSION, "mode": "observed", "nodes": nodes, "edges": edges,
               "hierarchy": hierarchy, "provenance": provenance, "labels": {}, "source_top": top,
-              "independent_architecture": True, "sample_kind": "authentic_architecture",
+              "independent_architecture": source_design,
+              "sample_kind": "authentic_architecture" if source_design else "generated_search_candidate",
               "training_eligible": design.get("training_eligible") is True,
               "training_admitted": design.get("training_admitted") is True,
               "extraction_method": EXTRACTION_VERSION,

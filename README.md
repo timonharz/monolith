@@ -8,10 +8,14 @@ better hardware than conventional search under the **same specifications,
 technology, proposal count, and evaluation budget**.
 
 > **Research status (December 2026):** The generation and evaluation pipeline
-> works, but the verified architecture-outcome dataset is small. A learned
-> policy has **not** yet beaten uniform or evolutionary architecture search in
-> a matched hardware benchmark. Monolith is a research prototype, not a chip
-> implementation or silicon PPA claim.
+> works, and a three-seed MPS campaign completed **15,800 optimizer updates**.
+> Some trained rankings improved a previously examined SHA3 search replay,
+> but attribution controls do **not** establish a learned advantage on unseen
+> hardware. The typed decoder underperformed conventional search. Monolith is
+> a research prototype, not a chip implementation or silicon PPA claim.
+
+See the [training results and limitations](docs/encoder-training-campaign-2026-12.md)
+for the dataset, checkpoints, matched budgets, failures, and reproduction commands.
 
 ## How it works
 
@@ -68,7 +72,7 @@ architecture-ranking training.
 | Candidate generation | Typed edits and search can produce compilable candidate RTL. Each proposed change still needs its own correctness and hardware checks. |
 | Functional verification | Some candidate comparisons are qualified; sequential multi-transaction proof coverage remains an active research task. Incomplete proofs are excluded from verified outcomes. |
 | Area and timing | Qualified results use Nangate45 Yosys/ABC synthesis and OpenSTA with electrical checks. These are **pre-layout estimates**, not routed or silicon measurements; power is not measured. |
-| Learned search | No demonstrated advantage over conventional architecture search under matched hardware budgets. |
+| Learned search | Small Pareto-coverage gains in a 120-proposal development replay; a post-hoc count-based control matches or exceeds them. No established advantage on unseen hardware. |
 
 Earlier v0/v0.1 studies used an analytical evaluator and are separate from
 real-hardware outcomes. The historical v0.3 search campaign is frozen at
@@ -81,6 +85,7 @@ real-hardware outcomes. The historical v0.3 search campaign is frozen at
 | [monolith/](monolith/) | Graphs, architecture compiler, models, search, RTL, and EDA interfaces |
 | [tests/](tests/) | Source-only and tool-dependent regression tests |
 | [docs/](docs/) | Design contracts, methods, and historical research reports |
+| [v1 research drivers](runs/monolith-architecture-intelligence-v1/training/encoder_campaign/) | Versioned MPS training, source-aware execution, policy freezing, and evaluation scripts |
 
 Start with the [architecture compiler contract](docs/architecture-compiler.md),
 [graph schema](docs/graph-schema.md), and
@@ -94,8 +99,9 @@ research direction.
 
 ## Reproducibility boundary
 
-This repository contains source code, tests, and method documents. Large
-experiment directories (`runs/`, `staging/`, and `output/`), third-party
+This repository contains source code, tests, method documents, and a small
+allowlist of first-party research scripts under `runs/`. Large experiment
+outputs (`runs/`, `staging/`, and `output/`), third-party
 RTL snapshots, EDA binaries, technology files, model checkpoints, and raw
 receipts are not committed. **A clone can run the quick start, but cannot by
 itself reproduce the reported hardware measurements.** Those measurements

@@ -1,0 +1,2015 @@
+{
+  "scope": "First-party research Python and method notes only; no datasets, model binaries, third-party RTL or EDA tools.",
+  "files": [
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/adams-ibex-u32-add-pair-v1/run_pair.py",
+      "bytes": 40394,
+      "sha256": "973a7d642dc0f81197b7281aec503dc3de94c0e43172436a7b0e6032323fbced"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/alexdsp-picorv32-mul-pair-v1/finalize_result_v2.py",
+      "bytes": 3132,
+      "sha256": "76853c8181efbf52f7a2363bc56049dd77e541cc53e9bc52eaaf7024bee106a9"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/alexdsp-picorv32-mul-pair-v1/run_pair.py",
+      "bytes": 22050,
+      "sha256": "8b7aea81f37cc306f373b9775c8e6928face7fe0c432f3142aba14221d1b0c7d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/anthony-bgordeev-mac8-pair-v1/build_original_source_qualification_v1.py",
+      "bytes": 14055,
+      "sha256": "40553bc8fb5a3bb8a4ea073cd70e6c554aafe5684eb94d8cdebbd7b9d0c86950"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/anthony-bgordeev-mac8-pair-v1/build_qualification.py",
+      "bytes": 13576,
+      "sha256": "e89bb92b760419bcd53af11472a0f320b72e44b53fbbd49958e3dcff2e6cf8dc"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/anthony-bgordeev-mac8-pair-v1/run_electrical_repair.py",
+      "bytes": 7587,
+      "sha256": "08002a473221e1f3a2120346f0622d6a9bb9b988605a6eb70f49f42b94d5f6f6"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/anthony-bgordeev-mac8-pair-v1/run_hardware.py",
+      "bytes": 3612,
+      "sha256": "2eea8e2023e2a5d56fb2f5e745a56336d5801ae3343e669d92803b35ff33c967"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/anthony-bgordeev-mac8-pair-v1/run_mapped_sim.py",
+      "bytes": 3584,
+      "sha256": "270978ade7c5c27544ae0cb70ffe37856ffb6487a777f2a8bf8d0e72c18070f7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/anthony-bgordeev-mac8-pair-v1/run_original_source_closure_v1.py",
+      "bytes": 5671,
+      "sha256": "0c87a31450156346246172c379dd5d7cb3779142560a938a22bc03f6e3e85c79"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/anthony-bgordeev-mac8-pair-v1/run_original_source_electrical_v1.py",
+      "bytes": 7220,
+      "sha256": "f207ac05ab4eb2a237b58e103d8e9f0bc3edf8fdfa237ee1b5ff8176aeba867e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/anthony-bgordeev-mac8-pair-v1/run_original_source_mapped_sim_v1.py",
+      "bytes": 3757,
+      "sha256": "13eca5b8be94732070b61af1fbb26012735b5e0ea4defbcfe923363fd5e121aa"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/anthony-bgordeev-mac8-pair-v1/run_output_repair.py",
+      "bytes": 3764,
+      "sha256": "140a785e1a87951243c15a3ac1aa583a1727a33f197fa328c602eb7ee31ec814"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/anthony-bgordeev-mac8-pair-v1/run_source_pilot.py",
+      "bytes": 8758,
+      "sha256": "b80fd5ccea3080e7f8789d492d8160fca76358d2a041a7b3cc80d363591313b6"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/crc-partition-search/audit.py",
+      "bytes": 9041,
+      "sha256": "31636bd41d2a9478e0b0c04f751a779cab365085ed57e35d2fbca1b8afb40f62"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/crc-partition-search/audit_complete_menus.py",
+      "bytes": 5067,
+      "sha256": "b3413792a18eb3acc900c1ba7fabc84f35b92c4b33ccb4440e23c8888f92a29d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/crc-partition-search/compare_replay.py",
+      "bytes": 5806,
+      "sha256": "ddce0239c6a4f1485764d0e23110a3c1a2d3ecd8229941653ad5a134a10230d7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/crc-partition-search/edits.py",
+      "bytes": 5897,
+      "sha256": "b686ffffcf31ea3d4c8c8771324d06e7c8cf69b0d7aa6917709500f998a0989b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/crc-partition-search/exact_search_expectations.py",
+      "bytes": 6852,
+      "sha256": "f04f30e1aa1784f4b28de873db119ee295d902ae4106443cc92b0d2a74ce8d85"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/crc-partition-search/physical.py",
+      "bytes": 8887,
+      "sha256": "b7b8cbd7a731f24960a8cf72fc861b2602e25ac5866e70fbf19f4b40c201c1f7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/crc-partition-search/post_search_measure.py",
+      "bytes": 5460,
+      "sha256": "8d4bfe85116d644e190bcb7055c9d8efe7b3ce6f1e1a6dd81a4843e837638ea1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/crc-partition-search/score.py",
+      "bytes": 10814,
+      "sha256": "937882fe0a395391e182a357babf987ef3c06cacd41f7e80b35bb2f06b2a1438"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/crc-partition-search/search.py",
+      "bytes": 6900,
+      "sha256": "13127d9e403ca193f2c6c7d275f1a3756c080cbca796c78c301d65010700e845"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/crc32-source-comparison/campaign.py",
+      "bytes": 13920,
+      "sha256": "9f31faf252736078e5b2b613583a365d100c2d7eb4749cf00092e0ca95c746b2"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/crc32-source-comparison/native_check.py",
+      "bytes": 3270,
+      "sha256": "1e11c046d793549adccac380f17eacc3c3217c58dba2b368c17e6426ffde52af"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/cva6-ibex-register-file-pair-v1/build_graphs.py",
+      "bytes": 5060,
+      "sha256": "fa00cb2598479a7ced1a71fdbd4e31c071f45c62fd8a6e1ac6cfd5337ba80732"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/cva6-ibex-register-file-pair-v1/build_qualification.py",
+      "bytes": 11886,
+      "sha256": "f75758acbb1ea1373fceb007e375da56786a492d0f8ef431817a91d92500daa4"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/cva6-ibex-register-file-pair-v1/correct_provenance_v2.py",
+      "bytes": 4684,
+      "sha256": "fdb9cf2d8dd6a5d2a082fba844c9580489036bff5843eaa977d37c79f1619a49"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/cva6-ibex-register-file-pair-v1/run_hardware.py",
+      "bytes": 3554,
+      "sha256": "fd30a7db51d5f69216c318cffd6232db3c9bd6b868a15e77a10cd8f1e3492ed7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/cva6-ibex-register-file-pair-v1/run_map_mutation_control.py",
+      "bytes": 3699,
+      "sha256": "3c881dc88b2ee7424c4dd3fc0348e5b4d9ee6655f34815c665cf0c26908612e0"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/cva6-ibex-register-file-pair-v1/run_mapped_proof.py",
+      "bytes": 4387,
+      "sha256": "78178b055c7d4d237ea8604b5b0cd07326de0df37b6c0224c823f7b39ea7e4c5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/cva6-ibex-register-file-pair-v1/run_mapped_workload.py",
+      "bytes": 5738,
+      "sha256": "372fba2bc1836fd771a0a729bfb2954654ff0ad6fff9c84b37b7b7c86a9086ca"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/cva6-ibex-register-file-pair-v1/run_source_map_miter.py",
+      "bytes": 5555,
+      "sha256": "09e001ce40c3dffc77e4d2b56d640a134d91d328594cc28de4f3549e231c4a16"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-multdiv-source-outcomes-v1/run_fast_mapping_eqy_v1.py",
+      "bytes": 3588,
+      "sha256": "9b08df33557cd7eafeb6b38306b2e647f1d4d8662d63ec4c44004b892967cb21"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-multdiv-source-outcomes-v1/run_fast_mapping_eqy_v2.py",
+      "bytes": 3070,
+      "sha256": "13205e2d1d269302d33144e00886be1a95d2a4feb6d0c7976406c84efecdf7bc"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-multdiv-source-outcomes-v1/run_fast_mapping_eqy_v3.py",
+      "bytes": 3610,
+      "sha256": "88166150f39ccdf64f6303f6e5820dbc7ca997145584521ace0f4ac767770ea3"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-multdiv-source-outcomes-v1/run_fast_mapping_reset_v6.py",
+      "bytes": 4033,
+      "sha256": "9dfdd70441e048cc5721773b3d7b7d0610f21482956ee46a9e0bd5faac9279e9"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-multdiv-source-outcomes-v1/run_fast_mapping_reset_v7.py",
+      "bytes": 4033,
+      "sha256": "8eadca37e61fa78d63f5005f7440f1ea7a11d5e1c62c6f612d2a8ce20c069806"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-picorv32-mul-pair-v1/build_qualification_v1.py",
+      "bytes": 12282,
+      "sha256": "ccc271e8e2ce22e1e2add5659f0d9f346c2d852f3fdada95e057e623ef45b48a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-picorv32-mul-pair-v1/run_functional.py",
+      "bytes": 5062,
+      "sha256": "aaed560efa01a4ce34ef103761bc531babc0bd6eff2cf3aee8ec4a02ba721bd1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-picorv32-mul-pair-v1/run_hardware.py",
+      "bytes": 6071,
+      "sha256": "718d9496565e1d967ba3efece505feccf3c039d10ade764670a728e95728dc99"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-picorv32-mul-pair-v1/run_mapped_functional.py",
+      "bytes": 5954,
+      "sha256": "3e80ac9d615fd2adb7d118358783dbac331b2a6b64d0d80e7c53d18e87f7a2ec"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-picorv32-mul-pair-v1/run_mapping_proof.py",
+      "bytes": 5027,
+      "sha256": "6b470eafba5ccfbbad108e46456cc1bf66926d9a4efb257a6adbfde04e646d42"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-picorv32-mul-pair-v1/run_wrapper_mapping_eqy_v1.py",
+      "bytes": 2932,
+      "sha256": "d0343f73a5aaa9a665d0a3119e83103d38ac7f69923b909426c6699d1ffe4acb"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-picorv32-mul-pair-v1/run_wrapper_mapping_eqy_v2.py",
+      "bytes": 4015,
+      "sha256": "5ef08c4a89351df19258bed3758d02bb4c8314c7e6685e0ecd0b0468e6de54ea"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-picorv32-mul-pair-v1/run_wrapper_mapping_eqy_v3.py",
+      "bytes": 4179,
+      "sha256": "d5e63db638132600d20524234335a63c00c1251e577705c1205cf4b91a240752"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-picorv32-mul-pair-v1/run_wrapper_mapping_eqy_v4.py",
+      "bytes": 4200,
+      "sha256": "4a32d60948325ec5274d5e7cbb76b8f351cb8ab538940cb2c82416d1a20bfee1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/ibex-picorv32-mul-pair-v1/run_wrapper_mapping_eqy_v5.py",
+      "bytes": 4341,
+      "sha256": "75eda438ece9c55cb20e0b3c5ee314a1849f4f98920433db727217e304e1032e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/matrix-transition-equivalence/assurance.py",
+      "bytes": 6236,
+      "sha256": "1ee1b911d266491892d62cf3890a11a25fe63e822e4029d331363c3c327c4565"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/matrix-transition-equivalence/close_contract.py",
+      "bytes": 10732,
+      "sha256": "6ff0c728d3aa680ed3688be2634d4604b77ce4f1a54d5935f0c71d9eb3181805"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/matrix-transition-equivalence/close_v2.py",
+      "bytes": 1599,
+      "sha256": "de1df9472d3719868299c7056135cbf879b1f4c811999615affa5a32ae52c58b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/matrix-transition-equivalence/ff_audit.py",
+      "bytes": 7496,
+      "sha256": "ceae51d2fc3817fdeaa752ddd9dd9155c16f5d363554480178dc80c9d3682b66"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/matrix-transition-equivalence/mac_complete.py",
+      "bytes": 2220,
+      "sha256": "aff3627199b20ebb20a933e29665c8c96884b50cd215a45848e82ec0ad5ec1e8"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/matrix-transition-equivalence/mac_partition.py",
+      "bytes": 8233,
+      "sha256": "801f53e68b53ffdd207f4db14bc86034178e648629ec88d598fedc3c8a8cd01c"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/matrix-transition-equivalence/obligations.py",
+      "bytes": 5058,
+      "sha256": "7814848d5592867929d392cc3f697d3c87dc5bb5869d965ec41704dc0bc8a13a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/matrix-transition-equivalence/reference_mac.py",
+      "bytes": 3493,
+      "sha256": "80fb41d5c776a02705819a226078031215136e5417e79e02599c8725e1e17ec4"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/matrix-transition-equivalence/run.py",
+      "bytes": 7445,
+      "sha256": "d66ebe7b61dc443d942f48dadeb8021013017d75cf5f318920a6c300f2910f00"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/matrix-transition-equivalence/transaction.py",
+      "bytes": 5929,
+      "sha256": "b25e2746d9decfadcb5a7fa47345686334f6229cd48cd2d975b75c2065bf53b2"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/matrix-transition-equivalence/transition.py",
+      "bytes": 5806,
+      "sha256": "e32ad1c2780b3ddf9715f6566ea8f2d3583fa4e427a72371955d6e4daa91f535"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/opentitan-arbiter-pair-v1/qualify_arbiter_pair.py",
+      "bytes": 11306,
+      "sha256": "f15056cd958b9b40ba7cbfe2e91c8a4b7e1dbf6d1ee0cc8631f59832e8c0591b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/opentitan-arbiter-pair-v1/replay_arbiter_proofs.py",
+      "bytes": 5480,
+      "sha256": "aeafb59f7fa8362bfaee27e79a2a7844e9517ab02480707bb7a578d8c40233f1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/opentitan-secworks-aes-sbox-pair-v1/build_qualification.py",
+      "bytes": 8823,
+      "sha256": "f07608ea5b62e47ef25ecea80727a79f7c1e44f88481eae4feea28265f4c4446"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/opentitan-secworks-aes-sbox-pair-v1/run_hardware.py",
+      "bytes": 3190,
+      "sha256": "4a52690e79ecf9e1e2c8349b4102d8a361ed52599cddfb79883aafb554a874ab"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/opentitan-secworks-aes-sbox-pair-v1/run_mapped_proof.py",
+      "bytes": 4198,
+      "sha256": "9c560e7b78ab8db74bb53979e58c52a36e9e44c4f6f1f7b991521d191c3941f2"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/opentitan-secworks-aes-sbox-pair-v1/run_source_proof.py",
+      "bytes": 7653,
+      "sha256": "91a4d762b8222c0807d443582df0f57b85e6952e19d27c911f70b98097fcac8d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/opentitan-secworks-aes-sbox-pair-v1/run_strict_timing.py",
+      "bytes": 5332,
+      "sha256": "21af1897ea90195591c611b9a8b27838becbd999d863d313df33e9ada51f66c8"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/picorv32-mul-source-outcomes-v1/classify_fast_final_map_attempt_v2.py",
+      "bytes": 3188,
+      "sha256": "d781a59ca040796e9457ef03cc13149cfc2b0927eb595ec0a78216c21b0ecad5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/picorv32-mul-source-outcomes-v1/qualify_shared_mapping_eqy_v4.py",
+      "bytes": 5787,
+      "sha256": "f2f978381a62a920b1e7c7e05e3f896b75c5bd56f385c932f626eb1a9c78c7f0"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/picorv32-mul-source-outcomes-v1/run_fast_final_map_miter_v1.py",
+      "bytes": 6222,
+      "sha256": "01df765e2c310075530ba422b47c61542ab822859a11a9aca151772697378262"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/picorv32-mul-source-outcomes-v1/run_fast_mapping_eqy_v1.py",
+      "bytes": 4422,
+      "sha256": "1f2744faab969fe915aae9b0ae18ac1d79b011065a2b26d6ae3def2889e2f097"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/picorv32-mul-source-outcomes-v1/run_fast_mapping_eqy_v2.py",
+      "bytes": 5226,
+      "sha256": "5e487a610261f3199d5fff289cd57ac935edb484a4bf58e85f436685603b146c"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/picorv32-mul-source-outcomes-v1/run_fast_response_depth_sat_v1.py",
+      "bytes": 4529,
+      "sha256": "3cb11dcd8dfe457094cee37ebaa327e3ba1dfb4c2e51daa4c917a7440f89245d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/picorv32-mul-source-outcomes-v1/run_shared_mapping_eqy_v1.py",
+      "bytes": 4391,
+      "sha256": "aba447a217b34a80c32bfecb1de466e4e968f974769d2b62ca0f3749fda678a3"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/picorv32-mul-source-outcomes-v1/run_shared_mapping_eqy_v2.py",
+      "bytes": 5348,
+      "sha256": "90b6298e8601a7d0bb4d42404f6d04fce00ff9bf8e2417ada0b62d757875867e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/picorv32-mul-source-outcomes-v1/run_shared_mapping_eqy_v3.py",
+      "bytes": 5433,
+      "sha256": "74f09b7f326c75019fd12029aaa19d0cbbc28d47e4fb738ef6bd68a87ea156b9"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/picorv32-mul-source-outcomes-v1/run_shared_mapping_eqy_v4.py",
+      "bytes": 5666,
+      "sha256": "7e28af154b6d796001620cbd6f2580b5874dcfde2d68fac06873a86938e11cc5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/build_qualification.py",
+      "bytes": 11903,
+      "sha256": "9cdfd162542c69a87868aa90596aad4382f2d1594138d5ab630cf68e406cb6f7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/run_elaboration.py",
+      "bytes": 1621,
+      "sha256": "9170ee05b807176a449e4899a7284863a410cf754184c6df59a1c588018e55c4"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/run_formal_pair.py",
+      "bytes": 3252,
+      "sha256": "af6c37cf1f03a70401af3ff6889c97413c4330c97b54df39a7046c52243f7447"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/run_formal_pair_v2.py",
+      "bytes": 2738,
+      "sha256": "2df4d50e3e2cc3659fbacf8945c537bd688b66be911e6eb187a251ec6829cbf9"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/run_formal_pair_v3.py",
+      "bytes": 2672,
+      "sha256": "06838649817f0b62bbc8e3544aeaba91382707631202f5337e5c6eb352008f2e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/run_mapped_sim.py",
+      "bytes": 5218,
+      "sha256": "d4cbc34f9433ac9e14c765cc4d9ae6725049cad4fdef6a6377199ae7985613d8"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/run_mapping_proof.py",
+      "bytes": 4554,
+      "sha256": "d40f79bad74c7af939072601e76bb37cf799c3c72073de2c9f8c6a515d3d475b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/run_mapping_proof_v2.py",
+      "bytes": 3257,
+      "sha256": "eaac3d1ab3571117f35eef01a8055236b68bbf8c951b0beee42544b61cfa73f6"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/run_mapping_proof_v3.py",
+      "bytes": 3048,
+      "sha256": "b92eff9e425f27fa9d5cd48836a687390f663b42ba1e46d39e890c585d53cad9"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/run_source_sim.py",
+      "bytes": 4700,
+      "sha256": "495fb1cc1310f7210dc27c4568fa30c5a0c08ce3c435c2d33df675bde9074c47"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/run_steady_benchmark.py",
+      "bytes": 7010,
+      "sha256": "0acbe04c1edace090c29374a5b90d841304b4c96db1605539675068e8ef48112"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/run_synthesis.py",
+      "bytes": 1981,
+      "sha256": "34017ff0241715ec77c2859d4a10741aa7a46a97706ca7390d3d10a7d923f2d8"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-fifo-pair-v1/run_timing.py",
+      "bytes": 2098,
+      "sha256": "b5e7c2536393702fed8bd6259ba7b9cd7bec3907d58c92ffc3cf80985d1760b1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-ibex-popcount-pair-v1/build_qualification.py",
+      "bytes": 13193,
+      "sha256": "8c1f1adea178b3ef50a1caafb66790e624c06f402f6209ac74be8f36f7f22717"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-ibex-popcount-pair-v1/run_hardware.py",
+      "bytes": 3925,
+      "sha256": "1a60a0bb19c995287c11ffd8875baa9fb216349aec8d7afd6f5255ef17bb4cb2"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-ibex-popcount-pair-v1/run_hold_repair.py",
+      "bytes": 6729,
+      "sha256": "29ad5c66c410465f9227dc99dfdf78b79aa19d0d6d3a7f44f632cf1366b3a152"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-ibex-popcount-pair-v1/run_mapped_sim.py",
+      "bytes": 3591,
+      "sha256": "ab9187d17e75fe14dad48bb0edc5d928a37a85e39d3808d35cc1f1a0a2454ee0"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/pulp-ibex-popcount-pair-v1/run_source_pilot.py",
+      "bytes": 8407,
+      "sha256": "f90ab1312a72ecd0d2f613152d9afefa0b93979fd6d2bfb766dae3c7ee186cfe"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-equivalence/arithmetic.py",
+      "bytes": 6624,
+      "sha256": "edcc7386583aa2ffaae7c8284094a9770991965f4e43c2b2fd07c32d3605f9c5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-equivalence/map_timing.py",
+      "bytes": 5734,
+      "sha256": "08d30ec31625a2b525c27e1bdb2d314466cb92cacf8519f0195e4184b8bfa78b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-equivalence/mapped_steps.py",
+      "bytes": 6603,
+      "sha256": "3ade05c4a8b72176da08744157807ba15dc30d0d878ee52fd8247ef98c1f3e65"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-equivalence/models.py",
+      "bytes": 3507,
+      "sha256": "5b145946faad0058644bf95850e6a81e1dd40a6b361f581f795ef0d14919f987"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-equivalence/protocol.py",
+      "bytes": 5806,
+      "sha256": "d4f1aa5a99d97b4f5442b0294250b1cb29ee4d3848ea142d1c53c8cc40c5e7d3"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-equivalence/prove_steps.py",
+      "bytes": 7173,
+      "sha256": "b743d4353f98b610ff3f3813761f399300d9755f81bc3ce3732b8d6dc03babbe"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-equivalence/qualify_dividers.py",
+      "bytes": 17853,
+      "sha256": "874a213ecb1bd639611b5dea303ad7378b3167ed7b6f526f4e93be9b9e9a1b0e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-equivalence/release_regression.py",
+      "bytes": 2658,
+      "sha256": "e8750013ba9c1502bd93c783ed7caf71c2280dc93fe25274583bb5c2e52c9897"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-equivalence/replay_dividers.py",
+      "bytes": 5132,
+      "sha256": "71be23a2f5247ac4d89579491a6c8de32b78b17d428983f2d789b21e58a22a81"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-equivalence/workloads.py",
+      "bytes": 6860,
+      "sha256": "e793c6a2858d645739314220b2b1578013fb395cfb6740dedf2a6d93925388b2"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-screen/audit.py",
+      "bytes": 4581,
+      "sha256": "a35f7c40e8ffe51cb82c39452b8eb19f37056174215a9492ea3b273e554b0e0d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-screen/edge_cases.py",
+      "bytes": 5369,
+      "sha256": "f3fcf4b2a3493eec9b9a425aaa6fee8c16d1620ad3d7fedbc85fdf3385e4916f"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/rv32-divider-screen/screen.py",
+      "bytes": 7008,
+      "sha256": "a6899e07cdf4613e9818f125208ec957d67674e8cc1c269b4077868ce9fd0e00"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-aes-sbox-pair-v1/build_qualification.py",
+      "bytes": 11495,
+      "sha256": "6e63425024db1f25926eab79ff5b18f173d29627dd7c46cf34474a3f71ac5c81"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-aes-sbox-pair-v1/run_hardware.py",
+      "bytes": 3171,
+      "sha256": "c45d06999a5566b419a0dc846f31f449830402022fc6779f03cd92c93b6bf191"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-aes-sbox-pair-v1/run_mapped_proof.py",
+      "bytes": 4137,
+      "sha256": "28702c896703497ac5438f6dbf54e614a0fce2b48e900e6ab09bd409d25f6be8"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-aes-sbox-pair-v1/run_mapped_sim.py",
+      "bytes": 4488,
+      "sha256": "d0cc55451f3900bc957d2b2259f29c2f53bf5c925f5e812aa3d8571a6b38cc69"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-aes-sbox-pair-v1/run_source_proof.py",
+      "bytes": 8882,
+      "sha256": "0cf33a355ee0b9808c6f318c15983a184bd73b3a5b50b45f6d117b5c673c95e1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-aes-sbox-pair-v1/run_strict_timing.py",
+      "bytes": 8921,
+      "sha256": "92ec2957cb1e36093ce2d04257e685c4491c4a857ce6123f0059e36d2f966373"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-encipher-comparison/aes_models.py",
+      "bytes": 5197,
+      "sha256": "bddb9713ddb48ea79e7fa7b9c1da8fdd67495754752f698d819547c26cd9d1f7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-encipher-comparison/aes_reference.py",
+      "bytes": 3491,
+      "sha256": "c8cdae303770b1d6d3f43d55e254675ab370d433277a6bf710d9b2dc30d78666"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-encipher-comparison/encipher_protocol.py",
+      "bytes": 2497,
+      "sha256": "ecb874e9e43b3560079546e7f6862dc0bb1fde92c71d008ddd8e18bceeb6850b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-encipher-comparison/map_encipher.py",
+      "bytes": 3437,
+      "sha256": "1727fa41d11a217f31280defa04730cfd8a9e3aa8b8e693e96a5cd4bf2467308"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-encipher-comparison/prove_encipher_steps.py",
+      "bytes": 7573,
+      "sha256": "2e2f7d720f4b72fffea19c2e696615f075c31e84b7178bc21da07d9eaa28e18b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-encipher-comparison/qualify_encipher.py",
+      "bytes": 11331,
+      "sha256": "38a9ccc0fa662197085320e9cd4e1910eee76e9c7a8165e140f1159afff9dcbf"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-encipher-comparison/recheck_encipher_maps.py",
+      "bytes": 3379,
+      "sha256": "a0a53e0882a481b6ca9c3c883c8eac6d8677c02c753f8107212d9aa104f40323"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-encipher-comparison/replay_encipher.py",
+      "bytes": 3711,
+      "sha256": "a9e117b12c6cbb7651fd79e3ef8c598ca91b7a80cfddc42f5e033a7353e0dd51"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-encipher-comparison/simulate_encipher.py",
+      "bytes": 4589,
+      "sha256": "aa966c561d8e3d173ce9b0376ddd6a13080f1b7362a02ea41da97382645ef652"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-encipher-comparison/verify_secworks_release.py",
+      "bytes": 6319,
+      "sha256": "8be5964de625903862d95f83b956d3ed7419a8cfaceae7890d99e75c42865bcf"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-mixcolumns-search/analyze_search.py",
+      "bytes": 9174,
+      "sha256": "db33705e74bfa1d5291beaa56ac4b094d284171151648bbc7098aa446692057e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-mixcolumns-search/cone_probe.py",
+      "bytes": 6152,
+      "sha256": "74dcf2a0d1b2adef9836589d4885d3fea51b479a65df28430353851546fbe8da"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-mixcolumns-search/confirm_results.py",
+      "bytes": 5422,
+      "sha256": "3c2e263629e826991b4ae4bfacec0794e749369932c511875a7d29d7210860d9"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-mixcolumns-search/edit_imitation.py",
+      "bytes": 6122,
+      "sha256": "09e3fa44f33972f734061668b0194c610f759d527167fb3cc303fb27ba87d4d8"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-mixcolumns-search/export_outcomes.py",
+      "bytes": 13022,
+      "sha256": "539223b02943dbe8f403df3b8f0f940c759171076d1ca5a7b4be7fe21f1b6fe3"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-mixcolumns-search/measure_edit.py",
+      "bytes": 9885,
+      "sha256": "d68f9f571bb866ca20f93174121a0d05198943c8812d86154ca4d23a6b2b3ae3"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-mixcolumns-search/prepare_menu.py",
+      "bytes": 6346,
+      "sha256": "824da2e384a9c7f23dbeda67212a305fe1005301db958c4a6f3de937d6a991a6"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-mixcolumns-search/release_audit.py",
+      "bytes": 4331,
+      "sha256": "2ba6978ebf6c6d3ca3dd0b0322340199ab24187f8f98cac08c32f0c51ff104e4"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-mixcolumns-search/report_figure.py",
+      "bytes": 2869,
+      "sha256": "514662e0c4fb032050cd5a7bca441f5a650ca8a59bdce0b6b306ea2229372e43"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-mixcolumns-search/report_figure_v2.py",
+      "bytes": 2930,
+      "sha256": "7bb17b0965cfeb21515e2d759850125ae426fee8c5e34ba572d174b9f95ee042"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-mixcolumns-search/run_search.py",
+      "bytes": 7117,
+      "sha256": "b3d638264925e4c6ac5b32981e5ab80bcc75e059cc90c19188c6299f92ee8725"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-mixcolumns-search/seal_policies.py",
+      "bytes": 11710,
+      "sha256": "d52effa8233ccd066369d55435cec21f0282b182260715553e1d4f2845b268bf"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/secworks-opentitan-aes-inverse-v1/run_inverse_campaign.py",
+      "bytes": 27575,
+      "sha256": "4376708fc33a1169e503b289d5e44a4472ff0d3256cc4447c7d022093f0a2931"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/serv-ibex-u32-add-pair-v1/run_pair.py",
+      "bytes": 30715,
+      "sha256": "841f94c9fc62a6b46121f640e08758f6e80bfb3b66ffa562fa9fd377a23ec43c"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/serv-ibex-u32-add-pair-v2/run_pair.py",
+      "bytes": 30718,
+      "sha256": "4b50a0b2f661ead7621de348a182997243896b818dcfda6268353177a4a0e461"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/analyze_campaign.py",
+      "bytes": 10870,
+      "sha256": "df65cbe96157199e28114f0f6a09fb561f72c00c1b6ecb7bba9efece6b818fcb"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/build_outcomes.py",
+      "bytes": 8143,
+      "sha256": "4589de1fc7256d48ae9f16006b44acca44e98837a5ddbcd12c1cfee1f36fef21"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/confirm_frontier.py",
+      "bytes": 2679,
+      "sha256": "95a3ee15fc3efe7f6f3aab1be7c4643fd1b44721028c8199d90168e3b6b75d27"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/confirm_neural_choice.py",
+      "bytes": 2320,
+      "sha256": "da94339c4aa13029b9a084b45bf937c5060083df03645c2a7bb3ff6c3542853c"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/measure.py",
+      "bytes": 6703,
+      "sha256": "f40718deb68449c5ba4f3e9b1313c9071da2b3970be7bd5b4019bed8a0365ee6"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/measure_v2.py",
+      "bytes": 7437,
+      "sha256": "a46bb218aee8315a72848569f07ae8a9cf82715f9025aa1de282087c40fc5311"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/measure_v3.py",
+      "bytes": 7440,
+      "sha256": "fd196e40ec53a12b77b4306aa3d53a162e7974bf9c6ad27812899709407e1ddf"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/measure_v4.py",
+      "bytes": 7440,
+      "sha256": "25eaafd3d678ec273492150dad8eaa4f79c52b0b2a5e730ba2c9018bee9c17d4"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/plot_search.py",
+      "bytes": 4439,
+      "sha256": "33f2288c5b446766ba27e34d95cf11562d19e294eadb4c52c54df58b88ca0782"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/prepare_sources.py",
+      "bytes": 6053,
+      "sha256": "53551cb81ffa1a0f11808b73dc7ed13d87d4ae65d2620b74868f083d4d8445e7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/prove_pipeline.py",
+      "bytes": 4560,
+      "sha256": "d4864f5903eeaebbe293ca3b724f7daa4f0f71ee929d7a342eb8c5afcf11501b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/prove_transition.py",
+      "bytes": 7017,
+      "sha256": "7e6a893534f61e6bc1a5c03e0f3601f2e1dd78bd710bb6d87b7d48d0127605e0"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/prove_transition_v2.py",
+      "bytes": 7125,
+      "sha256": "7c6e12d0af41f76fc80956bce262a5e6f19e8210db022e535839f2cb3b0e61d7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/prove_transition_v3.py",
+      "bytes": 7140,
+      "sha256": "45ccfc8561d98a176822ae69dcaf8a6fd6fe0b6d4edaa9fd7534bc4f342136b5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/prove_transition_v4.py",
+      "bytes": 7316,
+      "sha256": "08254c1d1c47cc0f397afdbe287081130c9abc52ad8da5ba245299c26478922e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/qualify_parent_map.py",
+      "bytes": 4049,
+      "sha256": "47c6791c7b38a0dc8235ec3f253c5e1af867bb0117273b229160c3f665576643"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/qualify_parent_map_v2.py",
+      "bytes": 4320,
+      "sha256": "1a082586099b0fdad270f488e1565e5e780a47ac6d246f2a641bed094e9ac359"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/qualify_parent_map_v3.py",
+      "bytes": 4320,
+      "sha256": "34bc15365d7775a51e24ae46633ae03a2c8ef9257b2829e9d2462e6245ddb017"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/release_audit.py",
+      "bytes": 9366,
+      "sha256": "111da5cd0edcd0b6f684e99c3fea39b9215b828e2bc546247cc596761b2f1b64"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/reproduce_search.py",
+      "bytes": 2961,
+      "sha256": "de35b356695110c0974a337adc3addcc1f1c651d3824df5feecbf042e25fa812"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/run_campaign.py",
+      "bytes": 5576,
+      "sha256": "36529c7f4c3f03522d597bad562c24497f3c12351ee289a49b4c3b6cb1bd1126"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/run_campaign_v2.py",
+      "bytes": 7100,
+      "sha256": "f7ac5dd8f3beb35053a139b2262c8b2698bce57d0b074263ad79e3fe55ce0eee"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/seal_choices.py",
+      "bytes": 8504,
+      "sha256": "666a325adf386d778fcdca1918d705feae51a82c50c97e694c7526f87d14a5cb"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/simulate.py",
+      "bytes": 5878,
+      "sha256": "36774549682be31f253f9b4b397cec6510d67271d144636727542368774bf033"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/simulate_v2.py",
+      "bytes": 6401,
+      "sha256": "a105161a25089c8cc058f35ee335427ae95ee71c6fbfcb3c6f559693981219b4"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/simulate_v3.py",
+      "bytes": 6646,
+      "sha256": "cd620655ab1a97bd5a19839094eca85161771d6011f700139f56c51f8afaf2d7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/sha3-theta-search/verify_outcome.py",
+      "bytes": 5902,
+      "sha256": "8ff50c2b3a9a072615372f3e4bd52657da719f6271bbdf2ab1272fadfc8f486a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/uart-source-comparison/audit_search.py",
+      "bytes": 9296,
+      "sha256": "d08d91b79891d1cd6a5cf2e23e09bd280466251b65434481534f1345783a789b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/uart-source-comparison/compare_search.py",
+      "bytes": 1645,
+      "sha256": "2c9cc7c9aeaa2ef957565e642cbda659c4640f81f7360015a6784e7667b14feb"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/uart-source-comparison/evaluate_width.py",
+      "bytes": 6800,
+      "sha256": "0025b17bc5e6fdf36057c2f826b58465dc7df2b8909b35cd736b02eac926cf92"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/uart-source-comparison/gnn_transfer.py",
+      "bytes": 8573,
+      "sha256": "eb8f5d2d20aaaad2af96b4f7a6a4cc79c0d3d23319170815dbdb31c86eb13128"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/uart-source-comparison/inputs.py",
+      "bytes": 4887,
+      "sha256": "32436ed57410e3ccaf48d983bfd22ce03351850960d2d91275f607d5ab84ba24"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/uart-source-comparison/probe_width_edits.py",
+      "bytes": 8439,
+      "sha256": "7fadafc301ff075c2a168b532976ef1f86ad640457e7966c9e90018e07abf71d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/uart-source-comparison/prove.py",
+      "bytes": 11216,
+      "sha256": "d1c6c54d79f6b86bd4c099092259fe41f7879594f20da83a47119cef8c366441"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/uart-source-comparison/qualify.py",
+      "bytes": 7063,
+      "sha256": "1518942b70c812d11c62d0c2711c1d9e0779576eeaa942eda5c21b7a6d46d713"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/uart-source-comparison/replay.py",
+      "bytes": 4499,
+      "sha256": "85807336b86047b0f12fc499e7c2a76ed09b58bcb1c6588105e15a29ae186ea2"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/uart-source-comparison/search_widths.py",
+      "bytes": 8213,
+      "sha256": "7ac9e9993b2729b9aa7bb32aba8ecba040c60eda0d214cd994f5ed90fb8411a4"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/uart-source-comparison/workload.py",
+      "bytes": 7283,
+      "sha256": "390e66de8437a93a07dc250449e1e769ea76a8a054fbcd580db4521525270f1f"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/zipcpu-cordic-comparison/compare.py",
+      "bytes": 2256,
+      "sha256": "f99598cbaacce891e0a59c0de715f2f9ca226a68add7a0fcdc7cf34e2c8fc04a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/zprize-pulp-fifo-d1-v1/build_qualification.py",
+      "bytes": 13376,
+      "sha256": "9c27757f85438def5a4f0b697277c6d3996b87056d6b354ed60cc03c974693a0"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/zprize-pulp-fifo-d1-v1/run_benchmark.py",
+      "bytes": 5252,
+      "sha256": "31cd7d5725f407aaf653a1f57747ecfe67f6570e22f92bcc2ffb15eef97c2914"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/zprize-pulp-fifo-d1-v1/run_hardware.py",
+      "bytes": 3532,
+      "sha256": "51437e9371ca9bcaa4ca864ed6d109790351e041b78152857728723c01274c2d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/zprize-pulp-fifo-d1-v1/run_mapped_pilot.py",
+      "bytes": 4943,
+      "sha256": "a5f2993ca53cba7e148f3976f4ecee39181c8aa558789ad06061f15424b16568"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/zprize-pulp-fifo-d1-v1/run_mapping_proof.py",
+      "bytes": 3964,
+      "sha256": "8dcca66a853133642992c7663bcb160438d61a9a6854af0c3d73c364ce070aab"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/zprize-pulp-fifo-d1-v1/run_source_pilot.py",
+      "bytes": 4965,
+      "sha256": "2545de9d1a1a4e1151fda96b874f67d61926d6290e29e9633c592e87e73a3101"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/zprize-pulp-fifo-d1-v1/run_spec_formal.py",
+      "bytes": 3196,
+      "sha256": "f2fab8a0f8bd04d5a6caf799c02e936fce2d1d5041304b282db0fb7f0235abe0"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/source-expansion/zprize-pulp-fifo-d1-v1/run_spec_formal_v2.py",
+      "bytes": 3202,
+      "sha256": "df4c534416d15d86b28546922a4f16e6e60f5cfa563f83abd6f78605d4a738e6"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/aggregate_sequential_timing_qualification.py",
+      "bytes": 12228,
+      "sha256": "9c4cf9db235096fa68afe87ec56f9673064bee6ba689055fa2055f38b70220c1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/analyze_source_ranking.py",
+      "bytes": 4493,
+      "sha256": "6971e7aeebadfa4b3bfb95e224af6373f5bed4546b38b3b063a28029ed48ab22"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/audit_existing_representation.py",
+      "bytes": 4800,
+      "sha256": "a60ce19798c8c08a0c35cf539dbdf646e2a9715157fc15d02fa8be27e7b16fdb"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/audit_n4_milestone.py",
+      "bytes": 5546,
+      "sha256": "54532090d8bc66c4724d8826bc6a5c3cdaf36f8768a298bcfc7677c180287692"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/audit_source_checkpoint.py",
+      "bytes": 3058,
+      "sha256": "00b234a8c2756a4d25de79e78e8a3dde540ff79724e81b1a41e79feec0133ce1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/audit_source_semantics.py",
+      "bytes": 4709,
+      "sha256": "7f6af9f9889561334116d8c19eef911c92164be7eb48df1f15f305de3961fe7f"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/audit_source_to_map_response_depth_v1.py",
+      "bytes": 6734,
+      "sha256": "a5067898d0fd9fd1c0d9fcbe1aa74f55bc944078d876ca363a62a1dc1ef31ccc"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/audit_v9_restoration_failure_v1.py",
+      "bytes": 4494,
+      "sha256": "ab26a90c990a91cb7c3309b3fef0816387ec07d23abd7cd5b3e9ead0b21db49b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/audit_verified_real_source_outcome_catalog_v4.py",
+      "bytes": 10763,
+      "sha256": "62f467049a82825fa400d232a2c8422108187fcaf2385fe3a084185bff5808aa"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/audit_verified_real_source_outcome_catalog_v5.py",
+      "bytes": 13430,
+      "sha256": "042f2fbb11a1eeeac70f7259355619cb84a55c4fd273d7f8bbfef0fd452b95ef"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/audit_verified_search_outcomes.py",
+      "bytes": 6208,
+      "sha256": "4efe1f6c4ea8a9123d1be2ad462b2106a8ec9776bf37ef2587130ba6660f7b88"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/benchmark_graph_transformer_devices.py",
+      "bytes": 7710,
+      "sha256": "55feb1f558191513e7f5f8cd886ae2e206aa092b23be3b25e788d987cc8c4e4c"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/benchmark_graph_transformer_devices_no_update_v1.py",
+      "bytes": 6364,
+      "sha256": "1f37a7494f73353592b4472ddbe6a3d2d1bd7a69e4153829c245406413919b78"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/benchmark_source_training.py",
+      "bytes": 3291,
+      "sha256": "409a7f3bc3f28e8e65274bacdea288f158f0742daaf08147d32f9e4e9d0cf58f"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_alexforencich_dsp_outcome_records_v2.py",
+      "bytes": 8792,
+      "sha256": "2565eaacc119a70c8e738527fd26c7513bc90826513add3070f28d7f790743cf"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_circuit_inputs.py",
+      "bytes": 3943,
+      "sha256": "9e318d633ff97c8e54a281429d99e413c995edb9a084bb7a7c5cf63b624d7f21"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_crc_verified_v19.py",
+      "bytes": 11430,
+      "sha256": "820e17770567378a2d26532300e0199e30926ff16299cc343df75fee4ece0c31"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_divider_verified_v21.py",
+      "bytes": 13390,
+      "sha256": "75385741d84cbe983f5c7ee97a0532d033205024cc09baba8691246d3f75c930"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_multi_family_verified_source_outcomes.py",
+      "bytes": 24557,
+      "sha256": "27072053ae428c7b36e894abae6f44c7c715b72655b3aff44fd9196f57054163"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_n4_verified_v18.py",
+      "bytes": 8318,
+      "sha256": "6e4e1d89e0f7465da3a4d6060410d3d107f09702db27dfa977496b539535a9e2"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_nvdla_cmac_source_outcomes.py",
+      "bytes": 13478,
+      "sha256": "6e965fc68fbde4e1758b861b0ed77f450f1a4242005e5e8ba14708763a9f695b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_secworks_verified_v22.py",
+      "bytes": 10173,
+      "sha256": "931b80b1b9ff49a1f86f6ab5fa9b11944203c62010886c9f1cda12fca6927507"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_semantic_inputs.py",
+      "bytes": 3949,
+      "sha256": "068a782d0c3c2792213ccb0726bd8f970abc6dc6a76aa9c08514e876577d34b5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_semantic_inputs_v3.py",
+      "bytes": 3955,
+      "sha256": "89811722adf28370c0d33368fbd3f933ba0d1c7dd80f984d6f0986a3c3e7d1b6"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_semantic_inputs_v4.py",
+      "bytes": 3955,
+      "sha256": "0895401051659cf2eb2de122587ee14c71d82fa9d6486bd8d7514106589697c6"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_source_architecture_corpus.py",
+      "bytes": 13030,
+      "sha256": "6ce8b094c628bfcd2e7c2a16e813c4fa159bd7230026cb51955c824c86f6c500"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_source_outcome_catalog_v1.py",
+      "bytes": 7798,
+      "sha256": "87399f08fd6a27f855d98dfe21cdef11266099897502090f4c9ce34039381d26"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_uart_verified_v20.py",
+      "bytes": 12951,
+      "sha256": "515ca12d6d72e48eb2f3575524a5ab5bbba13b5d4c48b2a059e4931cd99da2ed"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_arbiter_comparisons_v1.py",
+      "bytes": 9023,
+      "sha256": "4dcaa392e681d16e4b24e5bae1060cf54678eba7072107cda7b1b0c103d3917e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_arbiter_comparisons_v2.py",
+      "bytes": 3910,
+      "sha256": "194760c0e5dc1e3514214099efa48869e96d7480b57748009dca27381ef693ea"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v1.py",
+      "bytes": 28226,
+      "sha256": "e192d2b6a2f76e392931d1086764ebf6e70acad1b1d52ca50a057b6a4b05e621"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v10.py",
+      "bytes": 13140,
+      "sha256": "806f28e6a5bd24a26f036622618cfffbcd8d9fa53133a72f6ff066092863a22a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v11.py",
+      "bytes": 12605,
+      "sha256": "69492e9cf422ef149399cd6c15551eae18df12bac608cd4771f39b2801bf2902"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v12.py",
+      "bytes": 5658,
+      "sha256": "ae8314f0e8c030935a4b91a2cead712cf80e325a992ab9aa7750d69cdc3493ea"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v13.py",
+      "bytes": 13951,
+      "sha256": "96e2de5a9bba197824bbd54bab0b386d193acd88d0c9983d32d892f85bf547cc"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v14.py",
+      "bytes": 13197,
+      "sha256": "0cc3e6f583dd27069c3caf058526d7d6ea8d6648adf89f6fad8771b4bdf25cf4"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v15.py",
+      "bytes": 14114,
+      "sha256": "9e3c89298a49378b8f1082049996e6561fa187b58398c8e24ebcfdcfd1c3de80"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v16.py",
+      "bytes": 6048,
+      "sha256": "b605c91184e0e6c3bb97d00ce9d4ea6bb2ac455716901df59e7c6145b945c406"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v17.py",
+      "bytes": 16602,
+      "sha256": "4cccc30ac1ed9a53dd899231d52920d6af276b2373d71113f890742246d020b6"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v2.py",
+      "bytes": 11658,
+      "sha256": "9a5edf81184beb7eebeb914daa917bdd35f5bbc4b056ea46aa2f585c777998dd"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v3.py",
+      "bytes": 8307,
+      "sha256": "adc6280f38c69986eeac7dc73180850a8ecf31702221d61e3af6b5cfe3682500"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v4.py",
+      "bytes": 11668,
+      "sha256": "3ae0671e296ae801dd77df8d15b5be77dac9153790cd1de4f6c64335a6e8a00e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v5.py",
+      "bytes": 11865,
+      "sha256": "8a352f4da3e336baf9d9c21c44f1169eba331caa1ac30f88c88ffd25a21b0b0a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v6.py",
+      "bytes": 13482,
+      "sha256": "5882a0eacac04b0437dd8b6a1c28ff548d6d0634ceee5b4bfd479b3117d717bc"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v7.py",
+      "bytes": 5050,
+      "sha256": "de64b392d05d5e574ffcf12e04931f6c758ce3d1f175885bd7fe9f5f7d87f687"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v8.py",
+      "bytes": 6856,
+      "sha256": "e89b22c9ff105f38075b63c8daf6a9b1fa00edc9f8c202ddace0fd3e9213ff83"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_architecture_comparisons_v9.py",
+      "bytes": 8325,
+      "sha256": "4da9305dda93aaaf04184b145f61ea7d4c6a761dad73d3aaecb3f08256551ba5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_candidate_outcomes.py",
+      "bytes": 21096,
+      "sha256": "d66bc688e54f4eaaac228b8c43970457f60701848fbe248d369fe7a3442dea48"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_combinational_comparisons_v1.py",
+      "bytes": 8596,
+      "sha256": "57190efe323bb488c6d6183afd159a01ab8b2f067b50093ba19f4a4a4dfd4b9f"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_combinational_comparisons_v2.py",
+      "bytes": 9771,
+      "sha256": "18ff52f07cd30bfd89e5dabebe44110cbf0c315825922a7653ec12a1ed94f95a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_combinational_comparisons_v3.py",
+      "bytes": 11093,
+      "sha256": "558c735acabc49c746f1fa494b9437d2bb2fd28b10856a09d72d0d851c9b7ff6"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_generated_n2_expansion_v2.py",
+      "bytes": 18341,
+      "sha256": "521d0b8542d2732bb948341e2c09681f78b7eb1fde594ad9a4bbd42c2aabb290"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_generated_n2_expansion_v3.py",
+      "bytes": 18341,
+      "sha256": "32991552a77d803dee3339db2e81b32a3f519d7e8983098f5124dd3a326784b0"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_real_source_outcome_catalog_v4.py",
+      "bytes": 9036,
+      "sha256": "5838944e8b834e9f959a83b3c82d0026c56441ffe747c24da1fa4afa29be5da3"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_real_source_outcome_catalog_v5.py",
+      "bytes": 10355,
+      "sha256": "db587f5c61c04fde88615bf14eb833e8264de6cf497632d66cc941133bcd2602"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_verified_search_outcomes.py",
+      "bytes": 12551,
+      "sha256": "9a778412ea58a7ce82daebfe64c247e2dd93c524756a3fe674f767726e82b663"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/build_voldemoriarty_pestream_source_outcome_v2.py",
+      "bytes": 6444,
+      "sha256": "19c632156db37a6b0115f8e9feed759393ea6ca87ce6b55f28e402ffe55c0d2d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/check_portable_backend.py",
+      "bytes": 3611,
+      "sha256": "d24834d452a36cfdfd85e17c0088c130f637997ac132aeceaf0a83e985ac612e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/circuit_graph.py",
+      "bytes": 7540,
+      "sha256": "3012cd93a779fc7956eeed0ac71da6437a1e9bbad33ec494a490cb114a0b7f7b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/circuit_semantics.py",
+      "bytes": 7008,
+      "sha256": "7a5ce826b701a929e196abc810c9fcc86a13560ab7c1cabed40f6e2b9074cdf1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/circuit_semantics_v3.py",
+      "bytes": 3059,
+      "sha256": "7292697d2aa0f58cc899e15c6940a467f2b0fe9d3e056fb963f6164deff3b767"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/circuit_semantics_v4.py",
+      "bytes": 1376,
+      "sha256": "4b5b0a2c08831a7aa5834c40846affe05c85d56dc288c2e60094a75474a15118"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/compare_transformer_prior_search.py",
+      "bytes": 10222,
+      "sha256": "91a11cbfa3c7c158ced4736a9cc0d807c072ffb8f9f139ea3cf982b5ad631bb5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/compare_v20_ranker_runs.py",
+      "bytes": 2289,
+      "sha256": "f6a848ca019ddad224eccde8d659987bc37e2d31d4f9ad36107205ae37196163"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/correct_fifo_source_manifests_v1.py",
+      "bytes": 3825,
+      "sha256": "fdbbf329e550ce1c249ac74634f3ab6e79ba5c8d24e52400227a7b6f33b89c4e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/benchmark_dense.py",
+      "bytes": 3108,
+      "sha256": "f0779d58859234450b023a2f8a3d6d1bb423417050e75e897c3cd774ad3dec42"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/common.py",
+      "bytes": 710,
+      "sha256": "a9f2775a7b8c2051ebf08eeea2c3c171324eab2414c795dcd3ff6928ebb0695a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/condition_ppa.py",
+      "bytes": 2839,
+      "sha256": "631e1ed58762168eac9e4336493b3afdb9ae8a2cc2a4e227ab73b3ade9fa1298"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/decoder_adapter.py",
+      "bytes": 3792,
+      "sha256": "ff2dc4f0d77c3bb087e365aa413cc08e2b912800dd0d9b76259c7f52c354f873"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/efficient.py",
+      "bytes": 1481,
+      "sha256": "fc53e28237905b668fd1462a4f2bbc552c047b574dcb4ba6abf2ca252c528c08"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/evaluate_search.py",
+      "bytes": 9986,
+      "sha256": "cf0584190945201721e066adc28af6c283c90626d8ab6925cc17ae6015edde32"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/execution_amendment.md",
+      "bytes": 2039,
+      "sha256": "9969662342c682776d2ab15bc310b36d34e368cbfd83c6d9388f854a615e9c37"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/model.py",
+      "bytes": 6556,
+      "sha256": "c7b96c9e5c1c606cf7beaddb5c0064804872da26e25e4647a21cc1eb1ba08f3f"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/model_v2.py",
+      "bytes": 6705,
+      "sha256": "e093a8b4ad74fa2594aa1e63f2df299267ebc21f14bad9a5a38d196743951728"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/model_v3.py",
+      "bytes": 7981,
+      "sha256": "ba8f31c6078d75d2352507a0fc2bdd1ec1d31fbebf2bf822b947b2a518ada4d7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/posthoc_controls.py",
+      "bytes": 5276,
+      "sha256": "d9428e5586957d2b7d3cf810c193cfd6643e99178c6072c1ba52d5a08f0ecd09"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/ppa_protocol.md",
+      "bytes": 3569,
+      "sha256": "766243b5cb8706c1132dc58cb1c6ad89c630e320d82f7059f5de0d4298a2e906"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/preflight_backend.py",
+      "bytes": 4645,
+      "sha256": "2434db4c9a8737854283b6e65bbd56bf468f9d44231737ac33df2d60ffa25c50"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/prepare_batches.py",
+      "bytes": 1894,
+      "sha256": "c426e7cfc6bceb1eff165a8bf875a1e5e6097f44a16fb3e61092ee20c8d493bb"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/prepare_ppa.py",
+      "bytes": 8541,
+      "sha256": "99a0fe47c9a071cde0863dcbdf3e69d74b05e62232f7e77474b9e35a115c1132"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/prepare_structure.py",
+      "bytes": 8335,
+      "sha256": "349a0a7ae05b73b4ec87ddbc44842d993570ebb337bd566f33f2deac252ef4d2"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/prepare_structure_v2.py",
+      "bytes": 8827,
+      "sha256": "5f136d8d66479725b3546983e0b5d81e47f7579d557df98a63b7928c654d9e8b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/prepare_structure_v3.py",
+      "bytes": 8963,
+      "sha256": "b3cff350ca941b7ca526f002c8b541865c54d0278c6860315572ec827d22e969"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/prepare_structure_v4.py",
+      "bytes": 10317,
+      "sha256": "4712f601839bb4507d017431e0ef126665a392e2911137dc980a7852b73f9fd8"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/protocol-before-split-amendment.md",
+      "bytes": 4131,
+      "sha256": "d24b77dd56bdc75efe1567d0c0681be8bea50cd79762eb7fd8c9b1eb8badbf87"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/protocol.md",
+      "bytes": 4313,
+      "sha256": "245c4b0e800ebaab0a6e8793ccf13f428671ea1bd20c29fa293d797dd8ddd7f9"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/run_ppa.py",
+      "bytes": 1061,
+      "sha256": "9d54bd1aa6eddb9df209a8685ec07edf346959e28355f8ab8de9ed480ae3a937"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/run_ppa_v2.py",
+      "bytes": 1051,
+      "sha256": "84fd04f14b99c1fc897b2287a15f9fdfb6ac76507e2c1460c968144afae6e499"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/run_ppa_v3.py",
+      "bytes": 1051,
+      "sha256": "728e03e331c5f09c2cb2fc007a9788370283a76a107d23eb7e1c277e9737fc37"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/run_ppa_v4.py",
+      "bytes": 990,
+      "sha256": "b46dcb3afdf1f3c61b1adb8ed4cd89755f2083ce46d0eef844e1ff03950d20d1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/run_structure.py",
+      "bytes": 915,
+      "sha256": "c933d5698e1bd7c93777b614c934164152759374782aff3ba019cda811a63e77"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/run_structure_source.py",
+      "bytes": 495,
+      "sha256": "3d240d47486fd7e180857e56cd88b11a4a0c8bc20fbd452833fb7afd219f8c82"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/seal_campaign.py",
+      "bytes": 9328,
+      "sha256": "b43e82e456f983daa04e1e9a4c6030f8a4f774d9d75cef9a7e9b0c3feed74ae5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/search_protocol.md",
+      "bytes": 3075,
+      "sha256": "57dbb7076c5d899f8837dee7119ec702b69afb6244b6aac86d900c83717e0e75"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/select_decoder.py",
+      "bytes": 3454,
+      "sha256": "46c312c81ead628a1d9bf73315ded2447694054eb2cc7d16fe5b8ecd0acb41e9"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/sparse_source.py",
+      "bytes": 5940,
+      "sha256": "21d519569d5c8e90efc1b118b3ccdedf240e33a0bc1b9fb22713859a0f8db5eb"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/split_structure.py",
+      "bytes": 932,
+      "sha256": "28afbafc49bf1fac683573d65c82a3779d49e1f6c6f6d85763b0ff863d193a9e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/train_ppa.py",
+      "bytes": 17255,
+      "sha256": "1b2a6a15ef457b60373928ff217ff64f50fa72fd1b16fe4793fd44c0428abc42"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/train_ppa_v2.py",
+      "bytes": 17434,
+      "sha256": "d07cfeacb3744bb198a99666236ec704524d6958f8f173f4471c32db1fc70c6d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/train_structure.py",
+      "bytes": 8524,
+      "sha256": "7732e46b612fc28d9e260105cb7861f877e5c7391ebc3672f05aad9fffc46505"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/train_structure_v2.py",
+      "bytes": 8530,
+      "sha256": "969971734954ec58c94b4cae0385417f253919f7fe06ee78b02072a6448856d7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/train_structure_v3.py",
+      "bytes": 8530,
+      "sha256": "ef5c5ceefbadfa6bdad032bc89b73b3082de01b4ea490ec456e53c9f36174dc6"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/evaluate_stage_c_new_seed.py",
+      "bytes": 24020,
+      "sha256": "4e9265b254dfcaf0b993e885668ebcde2c97db1864b19dbade438a377e74fd69"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/evaluate_transformer_prior_pool.py",
+      "bytes": 9521,
+      "sha256": "a464864b2b8f5dfbffb188a79b75ccea2828ca87563d0d3ea01a7edee90c791e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/fit_final_source_policies.py",
+      "bytes": 2951,
+      "sha256": "2d2a6f29df0421f3e9ed0d83b1e8ef01ce27ca3d2acd5dd4cde59d00336e6ebd"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/graph_ir.py",
+      "bytes": 19309,
+      "sha256": "5cc79fbf1d2a3b39315a0f71f2fc52f0146136bde05804625427ddf96ccb862b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/graph_transformer.py",
+      "bytes": 7551,
+      "sha256": "192f96d1a2b8dd3c1e1f19450df23169bda080cec4f8163007a85e17e37dafc4"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/measure_alexforencich_dsp_source_outcomes.py",
+      "bytes": 15861,
+      "sha256": "7e3f8b5a4cc8d35b6db3ec4571bec4fd45ca7de53a13b07b41163fc8f5ea9c04"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/measure_bgordeev_int8_matmul_initiation_interval_v1.py",
+      "bytes": 10734,
+      "sha256": "fa6cc2218a51266f9fdc215efddcd7e72544a42be5544d2a9f6980edf30ecf73"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/measure_matmul_reference_baselines.py",
+      "bytes": 6276,
+      "sha256": "487bb3c5b5d91f2e2b7a94348f8b37e42eda970bcbe8dbeab0c66e360cade7ae"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/measure_sequential_source_timing.py",
+      "bytes": 33396,
+      "sha256": "a25c6383ee36525a6017d2b49fb284f68080f011db7482580d22372082208957"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/measure_source_baselines.py",
+      "bytes": 14630,
+      "sha256": "0a3845978a9004fe364527bcb5c26c2af8a4eaf271a22afbec98e16ae433c718"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/measure_voldemoriarty_pestream_source_outcome.py",
+      "bytes": 12932,
+      "sha256": "952ec784ac4f4550e1cf1015b3ceeda8d2b302be7f58adc928cf2b93129a4411"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/pairwise_architecture_ranker.py",
+      "bytes": 2859,
+      "sha256": "1642b1c2431949e53fae97b971d7aeccf0dc3d21912c3647aac1e68ec30755e5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/preflight_circuit_mps.py",
+      "bytes": 6849,
+      "sha256": "664204305876e328268bf111499bc84ca4408e6d702c4589c1c939d2f9cc8534"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/preflight_circuit_mps_v2.py",
+      "bytes": 6911,
+      "sha256": "2278734e6c3baf3df6a64d9a0656625614fa0640fa1c0e90a4cb51613c1d8b5f"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/preflight_circuit_mps_v3.py",
+      "bytes": 6952,
+      "sha256": "e48e10b7013401898e9e6db22b8c824f89bf38485567b66050d4961facdf1380"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/preflight_circuit_mps_v4.py",
+      "bytes": 6993,
+      "sha256": "4f059f6c2028c83e36b3255a48ed4ea1f0cee8d773681c6e636f8f9515febdfd"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/preflight_circuit_mps_v5.py",
+      "bytes": 7034,
+      "sha256": "be6d45a94959ded00dbfbdda2b1ba5a71c5228b9202e37684012330396b3dc1e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/preflight_circuit_mps_v6.py",
+      "bytes": 7075,
+      "sha256": "17f70543779622a6eb32e4782bd9c14e18f9619d5414088f9f06eaf1f72f05c1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/preflight_circuit_mps_v7.py",
+      "bytes": 7120,
+      "sha256": "00ef73880c4f73798486f1782d6ed9fc42637bf9946b09d4a0e2aaf646d5d03f"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/preflight_circuit_mps_v8.py",
+      "bytes": 7195,
+      "sha256": "4d25723103a317042a2e7983a2448b5b9a3cb76a5b731f0cbfe2814dc859255a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/preflight_verified_v19_mps.py",
+      "bytes": 7078,
+      "sha256": "74d1e5ba388b7b862518f531142c7940024bce04cba89a26031c654fbf73e73c"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/preflight_verified_v21_mps.py",
+      "bytes": 5747,
+      "sha256": "45d1ad938b02c7d6e09258a5462b71ef72f56b235faf99771b3818fcd6082e1c"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/prepare_pairwise_ranker_v13.py",
+      "bytes": 8761,
+      "sha256": "310fbd328398c655de76853a74efe2b837c559d8984ae96b4a72df1a9f6a340e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/prepare_pairwise_ranker_v17.py",
+      "bytes": 8633,
+      "sha256": "3d86e770be10a94bd873edb7ec5cb90d0550fe67b5df817ad5afd4f72cb8d861"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/prepare_pairwise_ranker_v8.py",
+      "bytes": 7112,
+      "sha256": "998c1f340f387e4775f9d33257f747b39194b5e25d0ccbe3f0a2d1142c518696"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_alexforencich_cic_source_outcomes_v1.py",
+      "bytes": 22219,
+      "sha256": "538242d3daf89c45ec99ef115792f8daf2cf1d062b6e5c479820c641a8d91499"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_alexforencich_cic_source_outcomes_v2.py",
+      "bytes": 22808,
+      "sha256": "384edadb291df6b3439204f13a9a130955962720201e5f9fa48222ca6b643688"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_alexforencich_dsp_source_outcomes_v2.py",
+      "bytes": 12758,
+      "sha256": "e3e216420099204bbc5b31a55b30552cd4a2d6002aa66eb9719b2da399270c8e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_bgordeev_int8_matmul_source_outcomes_v1.py",
+      "bytes": 31013,
+      "sha256": "e4509a0fec9172b7727ee2f2d4e6818a03fa2be07f9acb44d7bb6ce0016ed0b9"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_bgordeev_int8_matmul_source_outcomes_v2.py",
+      "bytes": 31273,
+      "sha256": "2f450d85dc2a768a5ebfce2099ee87e4e998490137b351ef1eececc5af55c4fc"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_bgordeev_n2_pair_v1.py",
+      "bytes": 9486,
+      "sha256": "0b5bd4121ce67fb11fd47c7e8df2fb5a9ab597e97251505324aa2e3d102d2ce5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_picorv32_multiplier_architecture_pair_v1.py",
+      "bytes": 14279,
+      "sha256": "bf5c57be3ac46fe1451f57c7a6df24f240c120385ca649282e0073da4e7893d1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_tms_bgordeev_n4_cross_pair_v1.py",
+      "bytes": 7555,
+      "sha256": "f583c5546a4a540261189dd1a7a824b062df7acea2045084933aa265c012bc46"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_tms_bgordeev_n4_triple_v1.py",
+      "bytes": 7443,
+      "sha256": "27bee772a18a4f91f020350329c5ce70d9a4edcb763089490e4496146bdf3a6e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_tms_bgordeev_n4_triple_v2.py",
+      "bytes": 7834,
+      "sha256": "04d0394565565187064b7e4366054f9ad1ef27b6bb187ccf23cf29110e26d43a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_tms_n4_transaction_measurement_v1.py",
+      "bytes": 6253,
+      "sha256": "857657afe58442ac413d2c0221bb5de73be7ad2f8439073ea70cc00ce9345988"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_tms_systolic_array_source_outcomes_v1.py",
+      "bytes": 24047,
+      "sha256": "78e6ab0e7419dbc637c70a34962aa3063bed0e683e6a9aaaa2020ac2776b9063"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_tms_systolic_array_source_outcomes_v2.py",
+      "bytes": 24341,
+      "sha256": "090e80b44b1817c49c391c499a010041c0462fe5e46d94792a725dee81e93330"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_tms_systolic_array_source_outcomes_v3.py",
+      "bytes": 24334,
+      "sha256": "19564394918089c1a906820deee7986e8d6462269b4badc30b8b7499c2ffab54"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/qualify_tms_systolic_array_source_outcomes_v4.py",
+      "bytes": 24334,
+      "sha256": "86f126fddec73c2087f5938f4511cb7f368273ea6ac9197b79ea50522d08860d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/rerun_typed_decoder_candidates_v1_mux.py",
+      "bytes": 5775,
+      "sha256": "3673dd973cddbb9781d75b94a2880b308412be4fe8c488f2182d0a9a1f111e5b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/reserve_sha3_family.py",
+      "bytes": 2727,
+      "sha256": "034dc1bfa59eb9ed8f70c0cc6f36ce30759f0c64d42002017bcba7d128705b44"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/reuse_source_batch.py",
+      "bytes": 2646,
+      "sha256": "f7cadd3b3aa89c4243241d2503e8b36ea0a63ffc4a1ec27d34f5d8a1d71fb584"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_bgordeev_n2_eqy_v1.py",
+      "bytes": 4650,
+      "sha256": "3e35e988c687f842a37275ddac06641cfba57808bbdf1b388b3fe16fd92d6f26"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_bgordeev_n2_eqy_v2.py",
+      "bytes": 5180,
+      "sha256": "8abda27c832c0272ab9f89597e79f40d3c227715b18fac87d4e69b8c129800b8"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_bgordeev_n2_eqy_v3.py",
+      "bytes": 481,
+      "sha256": "a758086a60656282b9af534c07b5e559ec13bb9c5645969117f79d22c5db4af5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_bgordeev_n2_eqy_v4_nofsm.py",
+      "bytes": 497,
+      "sha256": "02f249b50af80cb60b58775d9ba42f3741efb9e6f0b1a78363e7e7f95fb312e4"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_bgordeev_n2_eqy_v5_nofsm.py",
+      "bytes": 4878,
+      "sha256": "8354791d1c186776bab1e75295e4e6a89cc657721060f655c9db9fda8112cb76"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_bgordeev_n2_hardware_v1.py",
+      "bytes": 7188,
+      "sha256": "f0b51c4fcc598e4a8453430225bc54c9201ca4aaa10c882bd9b536bb35447ae0"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_bgordeev_n2_hardware_v2_nofsm.py",
+      "bytes": 5497,
+      "sha256": "b2f900d10b7adfa173344b5b878a056de3e5a11018a1118b6c4e9d03bafd064b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_bgordeev_n2_mapped_sim_v1.py",
+      "bytes": 5911,
+      "sha256": "1ccb4262beaca39aa6577b26e51131c6f22710c9bd4b423a408961465422b4d0"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_bgordeev_n2_mapped_sim_v2.py",
+      "bytes": 4913,
+      "sha256": "2cd59e81184996842f422ebf7a4e2dee4341713e9ce6dc133bb5c0c117f75912"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_bgordeev_n2_mapped_sim_v3_nofsm.py",
+      "bytes": 408,
+      "sha256": "0d9c08645bf433bc8384b3848ab7a93060d03540be8d16e8a5eb0e439f7aa864"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_bgordeev_n2_source_campaign_v1.py",
+      "bytes": 7193,
+      "sha256": "7b980ebeebeddb37d88c7af0b57613c8941bc64fd898b8bc15c7c263c2a856b7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_bgordeev_n2_source_spec_v1.py",
+      "bytes": 3875,
+      "sha256": "954870ce521a1b03ad6b7a7439b0a771de01fb611f418c9c84a47ab4503f6373"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_pairwise_ranker_mps_diagnostic_v1.py",
+      "bytes": 18413,
+      "sha256": "bfbe58763409dc99d45db844bfc0ab454989f1f73609971c1ba115c4a9e559db"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_pairwise_ranker_mps_diagnostic_v2.py",
+      "bytes": 18868,
+      "sha256": "6cb4730d079b53925c341a59d304b4571c1c221f64dc9ee59f3953ed3cd87017"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_pairwise_ranker_mps_diagnostic_v3.py",
+      "bytes": 19751,
+      "sha256": "9cb8e4765a418c986a51ec48d6cfcf0c9f6cf1267a7f4b74d1c50d850e48d207"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_pairwise_ranker_mps_diagnostic_v4.py",
+      "bytes": 20575,
+      "sha256": "6f6288f245f0188893c122e669e4b0d221d7b39a35460c0491c97cebb29f22b3"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_regression_phase_safe_v3.py",
+      "bytes": 2931,
+      "sha256": "9d99f0965be08d2b21f7d11c64f149efbddd8b3a75c5656a45764234528b7584"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_source_aware_ranking.py",
+      "bytes": 14687,
+      "sha256": "89846c40e36afc5b08c6e3f5a741b2b9f94d1f52f7b1ba902dfa9e9b83e1c0af"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_source_aware_ranking_v2.py",
+      "bytes": 14675,
+      "sha256": "bc54ea80d113d8e0b373929a29e948bc3c7bde3784a51bb83760f0aaf57b2b2d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_source_aware_ranking_v3.py",
+      "bytes": 14961,
+      "sha256": "e3511d783fb0b0eaa9ac7a6c6fa001febfc72cc77196fe7f3e48aa0b2d2a7a03"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_typed_edit_decoder_pilot.py",
+      "bytes": 18242,
+      "sha256": "395e117ca4aa79dfdc486c01cfc43d83b3b38ed511e4089cb733d5409218be63"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_v1_mux_bounded_proofs.py",
+      "bytes": 8909,
+      "sha256": "4202ece50207de503f0581b17ba21dd0ffb4e46ed08b9203c2e71d745be003f8"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_v1_mux_multitransaction_proofs.py",
+      "bytes": 12876,
+      "sha256": "664e41e86c20f6ea7ebb5042f69df95b5c47b0ce276fad902a839e74a6ca839c"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_v20_heldout_ranker.py",
+      "bytes": 14733,
+      "sha256": "709314508d00f865a4906cbb8d345b6a3bdff21c70d57cd607cc49ed2c497120"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/run_v22_heldout_ranker.py",
+      "bytes": 5691,
+      "sha256": "d6502c8b68b1bab5cc2c4d5a65e57994ba82c6fccc0fcfc1e08491a8ba5f9080"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/runtime_device.py",
+      "bytes": 1698,
+      "sha256": "5eacf725e778d269f92fe87956d4a60231555a7d638bd530a764cd025325b307"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/source_outcome_development.py",
+      "bytes": 5297,
+      "sha256": "35991d944f03a61f94217a64666c02f474c8e567345f40d88e398f1e1242424a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/source_performance_linear_probe.py",
+      "bytes": 18884,
+      "sha256": "b026b62340799ff607b6f9162352e9d84a9ecbc36923d49ec875abcf0b921f20"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/stage_c_generated_descendant_ranker.py",
+      "bytes": 27771,
+      "sha256": "9626242ea35f80c80c6e7f10379b8ef54276947f2498a4a453e43b461189a2cf"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/train_graph_transformer.py",
+      "bytes": 33747,
+      "sha256": "a264798b2a4e859e25caa91e8be998c37759bc2124a9eb93fb1e1a05698ce5ba"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/train_real_source_ppa_ranker_mps.py",
+      "bytes": 21151,
+      "sha256": "85e1053100e7ba2e43706d83d07ae92486237bbacf32f3045c18923029b6f4da"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/train_source_performance_head.py",
+      "bytes": 19386,
+      "sha256": "c35098ce7a2622d478293fcf1bdbcd779057c126a93956319fbf2cca02b204ab"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/train_typed_edit_decoder.py",
+      "bytes": 13969,
+      "sha256": "a2f06c2ba10e23cb281977937ea854657a8668dfe1e1050e93485d74cc5026f1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/transformer_prior_search.py",
+      "bytes": 26490,
+      "sha256": "7475d77cd0e0c5a1e7a6408a18cb6f07aeacbd05c7877c1e1f2cab51d55e9c26"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/transformer_search.py",
+      "bytes": 22947,
+      "sha256": "923f3fbd8533f1792214165c476912902dde6622bb10e24f5bb91b515e0af16e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/typed_edit_decoder.py",
+      "bytes": 29920,
+      "sha256": "2788de36a21a9f18f2d4e5a70af1cceda8eb0e3f26ed6a0bd4a28f80ef788b7d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/typed_source_edits.py",
+      "bytes": 2517,
+      "sha256": "ba714ac95c805b3bc42cd4b8a4d254e84e89e1ce0fc6c31638826e3f9040fadd"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_circuit_sensitivity.py",
+      "bytes": 4969,
+      "sha256": "0a50b823a7761e6898c27789d884dd71a0c647c0270cf6a335827b6b008c8c66"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_final_source_model.py",
+      "bytes": 5845,
+      "sha256": "f45fb40963d2acac65a4b70397896dbba3ed850e1c307dd090471165ad518d98"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_source_transformations.py",
+      "bytes": 5446,
+      "sha256": "c847e7cd7d8f00dc487371e025a451b5e8e446301a865c71f302f1c5c05962fc"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_source_transformations_v2.py",
+      "bytes": 5628,
+      "sha256": "c53365130cb3a7cfb6346754b84d86423f008db99beae08e18e83ff512fabdba"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_source_transformations_v3.py",
+      "bytes": 5898,
+      "sha256": "d17aafa862dd34ba33d1e690b704172fa5cc2480680a7aea34154165bbd2c9b0"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_arbiter_comparisons_v1.py",
+      "bytes": 9470,
+      "sha256": "d9a841d5f9818a7e02d7cf8fdc7d9c9dea34dd18ebb1fc042a177cfcd06acf7f"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_arbiter_comparisons_v2.py",
+      "bytes": 5785,
+      "sha256": "2f9f8bc98bbb2e6fc2e16efa45a1fa7bcb0236f35c89fac81cced1e549e98ab3"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_architecture_comparisons_v1.py",
+      "bytes": 16347,
+      "sha256": "1693efef01b1baa893bdf6e0103f7ba96692d310c861a187ce02f8cd57729fa5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_architecture_comparisons_v10.py",
+      "bytes": 9268,
+      "sha256": "df115b1e94f5188f89b479b18aca763757f3a26e8487eef2e00ea60c3125f453"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_architecture_comparisons_v11.py",
+      "bytes": 9955,
+      "sha256": "bdc4a8c30defef7eca5a6bb68fabdef97960ce5402961ed22988030b451fe15c"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_architecture_comparisons_v12.py",
+      "bytes": 9444,
+      "sha256": "ff7abfbe171e1be540114939d8bcdd39dc0fba7adf32944ff51cbfe472615dbb"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_architecture_comparisons_v13.py",
+      "bytes": 10270,
+      "sha256": "938b0a3b71e1740209edfe098cd459d189a38e9e02dd63e38c89e793ea51632b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_architecture_comparisons_v14.py",
+      "bytes": 9090,
+      "sha256": "270bd4c3675f91ae0372800bf33a545c36e31ddc279259135ab8515312604cfa"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_architecture_comparisons_v15.py",
+      "bytes": 11608,
+      "sha256": "6f1e12605b819b1f348cb4882e8f1647a6818208811a8d47555ff71830bbd61e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_architecture_comparisons_v16.py",
+      "bytes": 5770,
+      "sha256": "fe4680b78a7e5901fc1bfcec1ea52d37fa12bc0398345f8268e76301d3a06c05"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_architecture_comparisons_v17.py",
+      "bytes": 9979,
+      "sha256": "54c0c6021b86be1b071d5fd3af8611e4e13795b44b143e3d9092731c5384cdba"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_architecture_comparisons_v2.py",
+      "bytes": 5545,
+      "sha256": "596160880e2ff0c73ff507b405527636f043d16e4ffa3593654266d89af80ff5"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_architecture_comparisons_v3.py",
+      "bytes": 8017,
+      "sha256": "3b5d6672c714fce5dd279563edb538820d1e77a76ff19466c2ece9ff89460f25"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_combinational_comparisons_v1.py",
+      "bytes": 11784,
+      "sha256": "fb6524f9b4d77a911d644fb348d8202414a1d5dc4cbb20893ca58150bfdb419b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_combinational_comparisons_v2.py",
+      "bytes": 13681,
+      "sha256": "d0df768a621bba8b3a5da4d23564392210ba0acedfce424d4fcfe00370234188"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_combinational_comparisons_v3.py",
+      "bytes": 17923,
+      "sha256": "480849c79cfd48868d9241d3b42da3124cf7f5a2cc02eeb9ba8ace5b7ef1d973"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_v20.py",
+      "bytes": 9851,
+      "sha256": "4c6a9065449c0c9d4c5c76bc6989d1257b5fd50d06168c180c20000080cc9e32"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_v21.py",
+      "bytes": 8263,
+      "sha256": "af80470a4500182c7e9b82f5612171634e9b31dbb7d1c12a422370118da65efa"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/validate_verified_v22.py",
+      "bytes": 8415,
+      "sha256": "cec80caa30f3198d8049f14f0cc5b5d2105746d5944946899253151339c5f2d6"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/verified_pair_loader.py",
+      "bytes": 6269,
+      "sha256": "b82ae0b6937acc9aaaab3ab78c087d731c04b3303a81ae91f372484b65846c84"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/verify_n4_release.py",
+      "bytes": 5072,
+      "sha256": "4ba9db33922f9682211474651924f56a73e044d89c7c8fd200818b336f902e1c"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/verify_sequential_source_baselines.py",
+      "bytes": 8712,
+      "sha256": "d8655561168991641b03cdec08737b08d6df8d37fa729f67d2b900edf8606465"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/wire_graph_transformer.py",
+      "bytes": 6742,
+      "sha256": "59b771f6649565e3b3a4867241fc4530a4cdc57d36cfdc82f7785c6db3b6aaf2"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/wire_graph_transformer_v2.py",
+      "bytes": 1401,
+      "sha256": "4f7b03cfcd17f7fd5a2fbd83410f370b82f5cc14d6ddb8b1895d307e32ff05f0"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/wire_graph_transformer_v3.py",
+      "bytes": 1364,
+      "sha256": "8e09861da1a2f0ce3881535e6b7d9c7a2242f5232c1358a0f58df24671703b24"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/wire_graph_transformer_v4.py",
+      "bytes": 906,
+      "sha256": "7460e49b3b9b318bf928d5db1facca18fbbac5d7b2db9aa33a37f74f2d93dd5d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/wire_graph_transformer_v5.py",
+      "bytes": 5101,
+      "sha256": "00677cbfd794251381a5a64617745ffe949e6edfbf662ca4ad3549b6941e85c2"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/wire_graph_transformer_v6.py",
+      "bytes": 5280,
+      "sha256": "56ce740bb2f6584566e0cbaf439d2bf9076a8dc049fe28bab64b34aa623bf608"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/wire_graph_transformer_v7.py",
+      "bytes": 5127,
+      "sha256": "021430f28e35d39b1054dbe1a02a3df3e584169954796109e7a27c802e4274d1"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/wire_graph_transformer_v8.py",
+      "bytes": 3327,
+      "sha256": "c35a98ef20dc833e2e3da7e0aba8714c8c6a2ba5065685b047f454d5fd83b2f7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/write_source_milestone_report.py",
+      "bytes": 26983,
+      "sha256": "fe3505cb4ab525afb615700cca619eb314da22c5108ab6ec123322760d1c0417"
+    }
+  ]
+}

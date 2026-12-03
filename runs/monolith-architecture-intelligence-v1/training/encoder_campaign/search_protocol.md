@@ -1,0 +1,15 @@
+# Frozen training-to-search diagnostic
+
+Use the existing 31 nonempty, source-verified SHA3 theta edit programs. This is a label-held-out development diagnostic; their earlier hardware results have already been inspected in the previous milestone. No new independent-generalization claim is possible.
+
+Each of ten methods receives four charged raw proposals for each seed 11, 23 and 37 (120 slots total): uniform, evolutionary, operator count, logic-cost heuristic, prior GNN, A frozen Graph Transformer, B supervised continuation, C legacy structural pretraining plus continuation, D source-aware pretraining plus continuation, and D typed decoder likelihood. Each learned trial uses its matching training seed; none selects the best seed using SHA3 labels.
+
+B/C/D use their UART-validation-selected checkpoints. Freeze checkpoint hashes and all static orders before the new evaluator opens candidate receipts. The common verified parent is allowed as context for every arm. For prediction heads, alternate the lowest remaining predicted area and lowest remaining predicted period for four slots, breaking ties by mask. This keeps both objectives visible without a learned scalar hardware reward. The decoder similarly alternates area- and period-conditioned sequence likelihood, with legal source grammar masks. It ranks the existing deterministic typed-edit menu and does not claim free-form RTL generation.
+
+Uniform uses Random(seed).sample(1..31,4). Evolution uses two Random(seed+1000) initial choices, then the existing benchmark rule: lowest measured area-period product among its own observations and the parent, flip bit Random(seed*1009+round).randrange(5). This transparent conventional-search fitness is unchanged from the established protocol. Duplicates and parent revisits consume slots. Other arms cannot see evolution's private observations.
+
+Existing strict Nangate45 evaluations may be reused after a request is charged, with source, map, proof, simulation and timing receipts rechecked. All methods use the same cache and candidate qualification rules. A new menu choice without a valid receipt runs the existing measure_v4 evaluator, unchanged checks and 900-second per-evaluation cap. Cache reuse saves physical work, not raw proposal charges. Publish reuse counts and original/new evaluation runtimes separately.
+
+Compare legal, correct and timing-qualified rates, actual area, period, latency, throughput and Pareto hypervolume with reference (1.5,1.5) normalized to the parent. Report per-seed values, ranges and paired wins/ties/losses; three seeds of one development family do not establish population generalization. Prediction diagnostics on the stored measured menu are explicitly post hoc and separate from the four-slot search score. No checkpoint, order or hyperparameter may change after the seal.
+
+Minimum-width is only applicable to UART. Report its verified width-4 outcome and compare the learned top-width choices on the validation menu, explicitly as a validation/development diagnostic rather than a second independent held-out test.

@@ -65,7 +65,8 @@ def _max_capacitance_violations(log_text: str) -> list[re.Match]:
     return [by_output[key] for key in sorted(by_output)]
 
 
-def repair_netlist(netlist: Path, violations_log: Path, output: Path, *, max_loads_per_buffer: int = 3) -> dict:
+def repair_netlist(netlist: Path, violations_log: Path, output: Path, *, max_loads_per_buffer: int = 3,
+                   declare_before_use: bool = False) -> dict:
     if not isinstance(max_loads_per_buffer, int) or max_loads_per_buffer < 1:
         raise ValueError("max_loads_per_buffer must be a positive integer")
     for path in (netlist, violations_log):
@@ -141,21 +142,31 @@ def repair_netlist(netlist: Path, violations_log: Path, output: Path, *, max_loa
 
     for (start, end), replacement in sorted(rewrites.items(), reverse=True):
         text = text[:start] + replacement + text[end:]
+    # Older frozen experiments placed each wire beside its buffer at the end
+    # of the module. Icarus requires explicit declarations before the first
+    # rewritten load. Preserve the v1 serializer for byte-exact replay.
+    early_wires = []
+    trailing = []
+    for item in buffer_instances:
+        wire = f"  wire {item['output_net']};"
+        if declare_before_use:
+            early_wires.append(wire)
+        else:
+            trailing.append(wire)
+        trailing.append(f"  BUF_X1 {item['buffer_instance']} "
+                        f"(.A({_verilog_net_reference(item['input_net'])}), .Z({item['output_net']}));")
+    if early_wires:
+        first_load = min(start for start, _ in rewrites)
+        text = text[:first_load] + "\n".join(early_wires) + "\n" + text[first_load:]
     module_end = text.rfind("endmodule")
     if module_end < 0:
         raise ValueError("Mapped Verilog has no endmodule")
-    declarations = []
-    for item in buffer_instances:
-        declarations.append(f"  wire {item['output_net']};")
-        declarations.append(
-            f"  BUF_X1 {item['buffer_instance']} "
-            f"(.A({_verilog_net_reference(item['input_net'])}), .Z({item['output_net']}));"
-        )
-    text = text[:module_end] + "\n" + "\n".join(declarations) + "\n" + text[module_end:]
+    text = text[:module_end] + "\n" + "\n".join(trailing) + "\n" + text[module_end:]
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(text)
     receipt = {
-        "protocol": "monolith-nangate45-max-cap-fanout-repair-v1",
+        "protocol": ("monolith-nangate45-max-cap-fanout-repair-v2" if declare_before_use
+                     else "monolith-nangate45-max-cap-fanout-repair-v1"),
         "input_netlist": str(netlist.resolve()),
         "input_netlist_sha256": sha256(netlist),
         "violations_log": str(violations_log.resolve()),
@@ -178,9 +189,12 @@ def main() -> None:
     parser.add_argument("--violations-log", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--max-loads-per-buffer", type=int, default=3)
+    parser.add_argument("--declare-before-use", action="store_true",
+                        help="Emit buffer wires before the first load for gate-level simulation.")
     args = parser.parse_args()
     print(json.dumps(repair_netlist(args.netlist, args.violations_log, args.output,
-                                    max_loads_per_buffer=args.max_loads_per_buffer),
+                                    max_loads_per_buffer=args.max_loads_per_buffer,
+                                    declare_before_use=args.declare_before_use),
                      indent=2, sort_keys=True))
 
 
