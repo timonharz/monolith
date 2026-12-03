@@ -1,0 +1,199 @@
+{
+  "best_actual_area_width": 4,
+  "best_actual_period_width": 5,
+  "dataset": {
+    "path": "runs/monolith-architecture-intelligence-v1/dataset/encoder-ppa-training-v2/manifest.json",
+    "sha256": "eb112b2d74572a7ca8a845228f2eab0cd6919700e25c2c05027f8a68e2775c30"
+  },
+  "minimum_width": {
+    "actual": {
+      "area": 175.028,
+      "initiation_interval_cycles": 80,
+      "latency_cycles": 80,
+      "period": 0.541,
+      "receipt": {
+        "path": "runs/monolith-architecture-intelligence-v1/search/uart-width-matched-v1/evaluations/width-4/result.json",
+        "sha256": "17d5e6de56cc87cd1440dee92096092e91c939f91c34e7e7ba91666c320cb445"
+      },
+      "throughput": 23105360.44362292
+    },
+    "chosen_width": 4,
+    "pairwise_ranking": {
+      "area": {
+        "non_tied_pairs": 190,
+        "pairwise_accuracy": 0.9894736842105263
+      },
+      "period": {
+        "non_tied_pairs": 189,
+        "pairwise_accuracy": 0.9523809523809523
+      }
+    }
+  },
+  "models": {
+    "B-11": {
+      "actual": {
+        "area": 175.028,
+        "initiation_interval_cycles": 80,
+        "latency_cycles": 80,
+        "period": 0.541,
+        "receipt": {
+          "path": "runs/monolith-architecture-intelligence-v1/search/uart-width-matched-v1/evaluations/width-4/result.json",
+          "sha256": "17d5e6de56cc87cd1440dee92096092e91c939f91c34e7e7ba91666c320cb445"
+        },
+        "throughput": 23105360.44362292
+      },
+      "area_first_choice_width": 4,
+      "predictions": {
+        "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/B-11/best-validation-predictions.json",
+        "sha256": "dccbb3f77ab1985760aafd10d16e07c5859d7c64356dbe9155a2132e3a316d6f"
+      }
+    },
+    "B-23": {
+      "actual": {
+        "area": 175.028,
+        "initiation_interval_cycles": 80,
+        "latency_cycles": 80,
+        "period": 0.541,
+        "receipt": {
+          "path": "runs/monolith-architecture-intelligence-v1/search/uart-width-matched-v1/evaluations/width-4/result.json",
+          "sha256": "17d5e6de56cc87cd1440dee92096092e91c939f91c34e7e7ba91666c320cb445"
+        },
+        "throughput": 23105360.44362292
+      },
+      "area_first_choice_width": 4,
+      "predictions": {
+        "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/B-23/best-validation-predictions.json",
+        "sha256": "b5e96eb4852f2f0931870cfa301cdb50feb493b6864f7ee069d3784f3039c669"
+      }
+    },
+    "B-37": {
+      "actual": {
+        "area": 175.028,
+        "initiation_interval_cycles": 80,
+        "latency_cycles": 80,
+        "period": 0.541,
+        "receipt": {
+          "path": "runs/monolith-architecture-intelligence-v1/search/uart-width-matched-v1/evaluations/width-4/result.json",
+          "sha256": "17d5e6de56cc87cd1440dee92096092e91c939f91c34e7e7ba91666c320cb445"
+        },
+        "throughput": 23105360.44362292
+      },
+      "area_first_choice_width": 4,
+      "predictions": {
+        "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/B-37/best-validation-predictions.json",
+        "sha256": "1148142d06402e253987c5f891affcab7bde7fd37fd1a636d22e62918bc1ef22"
+      }
+    },
+    "C-11": {
+      "actual": {
+        "area": 175.028,
+        "initiation_interval_cycles": 80,
+        "latency_cycles": 80,
+        "period": 0.541,
+        "receipt": {
+          "path": "runs/monolith-architecture-intelligence-v1/search/uart-width-matched-v1/evaluations/width-4/result.json",
+          "sha256": "17d5e6de56cc87cd1440dee92096092e91c939f91c34e7e7ba91666c320cb445"
+        },
+        "throughput": 23105360.44362292
+      },
+      "area_first_choice_width": 4,
+      "predictions": {
+        "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/C-11/best-validation-predictions.json",
+        "sha256": "78b119d647318c2d90f0f2bd6f632299355f99ecea303613c2ed643723ccda2c"
+      }
+    },
+    "C-23": {
+      "actual": {
+        "area": 175.028,
+        "initiation_interval_cycles": 80,
+        "latency_cycles": 80,
+        "period": 0.541,
+        "receipt": {
+          "path": "runs/monolith-architecture-intelligence-v1/search/uart-width-matched-v1/evaluations/width-4/result.json",
+          "sha256": "17d5e6de56cc87cd1440dee92096092e91c939f91c34e7e7ba91666c320cb445"
+        },
+        "throughput": 23105360.44362292
+      },
+      "area_first_choice_width": 4,
+      "predictions": {
+        "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/C-23/best-validation-predictions.json",
+        "sha256": "8a68a544d79a31a630a40da2e11ae4520fe7a48f063e1a37d2b053a2b9e414a6"
+      }
+    },
+    "C-37": {
+      "actual": {
+        "area": 175.028,
+        "initiation_interval_cycles": 80,
+        "latency_cycles": 80,
+        "period": 0.541,
+        "receipt": {
+          "path": "runs/monolith-architecture-intelligence-v1/search/uart-width-matched-v1/evaluations/width-4/result.json",
+          "sha256": "17d5e6de56cc87cd1440dee92096092e91c939f91c34e7e7ba91666c320cb445"
+        },
+        "throughput": 23105360.44362292
+      },
+      "area_first_choice_width": 4,
+      "predictions": {
+        "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/C-37/best-validation-predictions.json",
+        "sha256": "36422b1bbd69f9deb2fe6351ef52d5bebc167458cfaf37c269a92e1cd85519e5"
+      }
+    },
+    "D-11": {
+      "actual": {
+        "area": 377.454,
+        "initiation_interval_cycles": 80,
+        "latency_cycles": 80,
+        "period": 0.6940000000000001,
+        "receipt": {
+          "path": "runs/monolith-architecture-intelligence-v1/search/uart-width-matched-v1/evaluations/width-23/result.json",
+          "sha256": "be5c3f980ff60b8dd49f76d7491188914d0655d21d4eeace2ce349e99eba17b8"
+        },
+        "throughput": 18011527.37752161
+      },
+      "area_first_choice_width": 23,
+      "predictions": {
+        "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v2/D-11/best-validation-predictions.json",
+        "sha256": "ddfa854106a54e04c58523b2b0e0e89921277ae70ba4c551f2a5e099c13e0bfa"
+      }
+    },
+    "D-23": {
+      "actual": {
+        "area": 175.028,
+        "initiation_interval_cycles": 80,
+        "latency_cycles": 80,
+        "period": 0.541,
+        "receipt": {
+          "path": "runs/monolith-architecture-intelligence-v1/search/uart-width-matched-v1/evaluations/width-4/result.json",
+          "sha256": "17d5e6de56cc87cd1440dee92096092e91c939f91c34e7e7ba91666c320cb445"
+        },
+        "throughput": 23105360.44362292
+      },
+      "area_first_choice_width": 4,
+      "predictions": {
+        "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v2/D-23/best-validation-predictions.json",
+        "sha256": "8893de5b50ccef9d9109ec59a6066ae87ee4e4570118fb1599581a36aa10b30d"
+      }
+    },
+    "D-37": {
+      "actual": {
+        "area": 175.028,
+        "initiation_interval_cycles": 80,
+        "latency_cycles": 80,
+        "period": 0.541,
+        "receipt": {
+          "path": "runs/monolith-architecture-intelligence-v1/search/uart-width-matched-v1/evaluations/width-4/result.json",
+          "sha256": "17d5e6de56cc87cd1440dee92096092e91c939f91c34e7e7ba91666c320cb445"
+        },
+        "throughput": 23105360.44362292
+      },
+      "area_first_choice_width": 4,
+      "predictions": {
+        "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v2/D-37/best-validation-predictions.json",
+        "sha256": "011b0ee7adfe2b23ce253ab8b8ba3283027a96de675bdaadbdfea9887e7b8dc8"
+      }
+    }
+  },
+  "new_hardware_evaluations": 0,
+  "scope": "UART was used for stopping. One area-first proposal per method; all outcomes were already qualified. No fresh search/generalization claim.",
+  "status": "completed_posthoc_validation_diagnostic"
+}

@@ -1,0 +1,191 @@
+{
+  "accepted_optimizer_updates": {
+    "ppa": 9800,
+    "structural": 6000
+  },
+  "completed_native_mps_runs": 15,
+  "driver": {
+    "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/finish_report.py",
+    "sha256": "f2d5fd20b0abcf4a5246ed015890c804b538be93ea8f08466457109ad9dcae80"
+  },
+  "full_ppa_graphs_checked": 98,
+  "new_hardware_evaluations": 0,
+  "new_training_updates": 0,
+  "protocol_archive_resolutions": [
+    {
+      "content_archive": {
+        "path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/protocol-before-split-amendment.md",
+        "sha256": "d24b77dd56bdc75efe1567d0c0681be8bea50cd79762eb7fd8c9b1eb8badbf87"
+      },
+      "original_path": "runs/monolith-architecture-intelligence-v1/training/encoder_campaign/protocol.md",
+      "reason": "SERV split amendment before optimization"
+    }
+  ],
+  "raw_slots_checked": 120,
+  "roots": [
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-structural-mps-v1/C-11/result.json",
+      "sha256": "6e5f8a9f721efcb61106ee793e1b5df3947bdb7ee00fba4f73e31e1907bf3b22"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-structural-mps-v1/C-11/config.json",
+      "sha256": "f21ff6c39afaf974682859bc2f63d4d328a16af73ae0ec22260d387bf9b706fd"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-structural-mps-v1/C-23/result.json",
+      "sha256": "4d4771218f981ed81088af2180dc770f88c5c49d9ffdf33400e622585a5ea00a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-structural-mps-v1/C-23/config.json",
+      "sha256": "d754754f5b7d0aed5fdc11e8ae062c2369c12c9c798f1e7abdc87634f9508a22"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-structural-mps-v1/C-37/result.json",
+      "sha256": "2ed21f224f740674e0eee88847b6d5c08a6819bf5436a498721b3877cad18c84"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-structural-mps-v1/C-37/config.json",
+      "sha256": "f0aa06b41a776f774440214486077b07c6de93463b51b34b35aa3daa1324af46"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-structural-mps-v2/D-11/result.json",
+      "sha256": "196c22479c243d9aca13892b4969e840b326ff7655fb646650693bec9f1efe59"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-structural-mps-v2/D-11/config.json",
+      "sha256": "d92d923d01eeeffc942d70b27bbb1e98473ac2a12231f6205cfe8fd29b93874d"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-structural-mps-v2/D-23/result.json",
+      "sha256": "2770144fa3f9643b785e80712ce0509ab37b024894f6646c77a3231531927b62"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-structural-mps-v2/D-23/config.json",
+      "sha256": "fef0f5c002187af2731ae27f240120d7b17711e645ef495a5866ae344757aaaf"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-structural-mps-v2/D-37/result.json",
+      "sha256": "db25a3d49e348e30ef09f069078d291e2e5373a05877b9869ded9d587cc237cc"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-structural-mps-v2/D-37/config.json",
+      "sha256": "00d7bf7723d03437fd43d37b070242d52c337ebd83a6ccd10542b65650661483"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/B-11/result.json",
+      "sha256": "e5c9c5a2e80bd340abd787b671a19f0fe27fa6c3acccacd4aa45f4fd61f89c2a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/B-11/config.json",
+      "sha256": "53dc2db5f84aa1f4abb99ef14d0614ce904b9f41cec3cc589694aab99fcedc39"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/B-23/result.json",
+      "sha256": "168af29b60eed44765358fc1ca253e631fcc8892c7a81abd35cb9c5989f8ad39"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/B-23/config.json",
+      "sha256": "728a52e32ba4f12aeda7c7fd61747da08e352a2f7ecbbe99855dca7a22058102"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/B-37/result.json",
+      "sha256": "d071cb6821ce52e837c9e49f8b968a8c11c903e7165d952e4b363ddd4b61bca7"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/B-37/config.json",
+      "sha256": "0acb2964ac0b5399d503117aecc5a200c56e4c812302fdcfeb415e4ce9957ec0"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/C-11/result.json",
+      "sha256": "88186f804401903ef491e95ba0fd8945700f1ec23c140707f54abea9b1144ebe"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/C-11/config.json",
+      "sha256": "d2e4888050d43519ce3234e7ef9a1affc38138a141fda6865f97e789f67e4f4b"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/C-23/result.json",
+      "sha256": "945492d9f9ef9054a0a11c1e75dc8caa21f8d9f87fe7dcdc47476b886924a522"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/C-23/config.json",
+      "sha256": "c030267db94baae3590b95f5a6f3f8d8d46b838e7778c1196bebb9b8ed69b5ff"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/C-37/result.json",
+      "sha256": "c8e93c3ca88044317ec43cf0dcabef4777e11c508bff6d5809d63e49cf12a773"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v1/C-37/config.json",
+      "sha256": "2a502e599c15f2351c49c369eb86162b397f7140b95cdcc98d52459d9037d461"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v2/D-11/result.json",
+      "sha256": "2213866aa1bd58733938e6c473a81b5cd803098a337ddadb4a651ada785ad6b9"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v2/D-11/config.json",
+      "sha256": "0ceaffce10d3b88df05ec30a90ebed12e6dc7f23c91ec5dcdbfb32c4be0cc016"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v2/D-23/result.json",
+      "sha256": "e92ced22aeadc54a5d6448c0be76a0757927cd0c7c54a97396bf71a3a8c81ec2"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v2/D-23/config.json",
+      "sha256": "29ae85f864da49c40b1dcae863bf91917b4be5e6fdd3d128db401e34e1aedf3e"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v2/D-37/result.json",
+      "sha256": "04d79d70bea98fb59758a095d9c20f27706080471cf33fb1fa6722c76cc01bd3"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-mps-v2/D-37/config.json",
+      "sha256": "e6ba459329a2e84e54fa474216bd234e5b62cc8d957fe586487a77468c2f9db4"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/dataset/encoder-structural-training-v4/manifest.json",
+      "sha256": "7991cd2e0db667975187a5c3474c1d279d99f637ab99015adfa041ca0ef52f65"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/dataset/encoder-structural-training-v5/manifest.json",
+      "sha256": "7b7df1ae9004953ab31e8b2692f6428648ad9ec3dba90c1823fb06ffec533107"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/dataset/encoder-ppa-training-v2/manifest.json",
+      "sha256": "eb112b2d74572a7ca8a845228f2eab0cd6919700e25c2c05027f8a68e2775c30"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-ppa-batches-v1/manifest.json",
+      "sha256": "34f1c13c1bae65d28ebdb8b9ed92aa824f4c2fcc27fc5a357dc6a374301f4a73"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-decoder-selection-v1/result.json",
+      "sha256": "5a38d34d21642696162259c27008611a25a2c58de02b1d572f8d9b06c3b50678"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-backend-preflight-v1/result.json",
+      "sha256": "204c67489956bd8e43b823197866fafbb0f8a5d799efdc6db48ec43ba9e0f5d8"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/training/encoder-dense-preflight-v1/result.json",
+      "sha256": "49d99f2306140a0efde292b8edf01b906ff27f749f5da51319bd056309c54087"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/search/encoder-trained-policies-v1/sealed.json",
+      "sha256": "5ead3919e508e5c6f6d438fbed1995bca3ea4dc8d385d5cc1514091f5f90801a"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/search/encoder-trained-matched-v1/result.json",
+      "sha256": "78e20b34af31adca9ced855bfbf349230ce5479a330f34155db1d3c9f5cf41ef"
+    },
+    {
+      "path": "runs/monolith-architecture-intelligence-v1/search/encoder-training-attribution-v1/result.json",
+      "sha256": "667cd90443c61fde6cd94cbfc34b361198ba6dea2d80629bedfd76ff3c255174"
+    }
+  ],
+  "scope": "Hash verification of references embedded in listed receipt roots; no new formal/STA jobs.",
+  "status": "passed",
+  "unique_files_hashed": 1826,
+  "unique_pinned_references_checked": 1826
+}
